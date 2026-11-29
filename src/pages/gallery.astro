@@ -3,12 +3,13 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Proof From the Shop Floor | Pumphrey & Co.';
-const description = 'Rare cars, machine work and metal repair, photographed where it happens: the floor of the Pumphrey & Co. shop in Campbell, CA.';
+const title = 'Gallery: Vintage Cars & Machine Work in Campbell, CA | Pumphrey & Co.';
+const description = 'Photos of rare cars, machine work and metal repair from inside the Pumphrey & Co. shop in Campbell, CA. Prewar, antique and classic automobiles.';
+const shareTitle = 'Proof From the Shop Floor';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main class="gallery-page">

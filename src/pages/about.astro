@@ -6,12 +6,13 @@ const poster = await getImage({ src: posterSource, width: 1280, format: 'webp', 
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Built for Problems Most Shops Can\'t Solve | Pumphrey & Co.';
-const description = 'Not a restoration shop with a machine in the corner. A machine shop first, starting with the original part and how the car was meant to work.';
+const title = 'About Pumphrey & Co. | Machine Shop & Car Restoration in Campbell, CA';
+const description = 'Pumphrey & Co. is a machine shop first, not a restoration shop with a machine in the corner. Rare antique, prewar and classic cars in Campbell, CA.';
+const shareTitle = 'Built for Problems Most Shops Can\'t Solve';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main class="about-page">

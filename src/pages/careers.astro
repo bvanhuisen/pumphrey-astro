@@ -3,12 +3,13 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Jobs for Machinists and Fabricators | Pumphrey & Co.';
+const title = 'Machinist & Fabricator Jobs in Campbell, CA | Pumphrey & Co.';
 const description = 'Machining, Babbitt bearings, fabrication and welding on cars most shops never touch. No application form. Email Matt with the work you\'ve done.';
+const shareTitle = 'Rare Work That Takes Real Skill';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main class="careers-page">

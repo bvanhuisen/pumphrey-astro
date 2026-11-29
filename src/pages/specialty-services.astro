@@ -3,11 +3,12 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Tire Shaving, Wire Wheels, Vintage AC | Pumphrey & Co.';
-const description = 'Hand mounted tires for wire and wood wheels, tire shaving, obsolete rim sizes and vintage air conditioning. Campbell, CA.';
+const title = 'Tire Shaving, Wire Wheel Service & Vintage Car AC | Campbell, CA';
+const description = 'Hand mounted tires for wire and wood wheels, tire shaving, obsolete rim sizes, wheel restoration and vintage car air conditioning. Campbell, CA.';
+const shareTitle = 'Tire Shaving, Wire Wheels, Vintage AC';
 import ContactSection from '../components/ContactSection.astro';
 ---
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main>

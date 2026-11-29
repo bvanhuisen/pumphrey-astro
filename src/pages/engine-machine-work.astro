@@ -3,11 +3,12 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Engine Machining and Babbitt Bearings | Pumphrey & Co.';
-const description = 'Boring, honing, line boring, Babbitt pouring and CNC parts for engines that can\'t be treated like catalog rebuilds. Campbell, CA.';
+const title = 'Engine Machining & Babbitt Bearing Work | Campbell, CA | Pumphrey & Co.';
+const description = 'Engine machining, boring, honing, line boring, Babbitt bearing pouring and CNC parts for antique, prewar and classic cars. Campbell, CA.';
+const shareTitle = 'Engines That Can\'t Be Treated Like Catalog Rebuilds';
 import ContactSection from '../components/ContactSection.astro';
 ---
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main>

@@ -3,11 +3,12 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Restoration From the Part Up | Pumphrey & Co.';
-const description = 'Restoration starts with the part, not the paint. TIG, MIG and cast iron welding, brazing, and cracked block repair in Campbell, CA.';
+const title = 'Vintage Car Restoration & Welding in Campbell, CA | Pumphrey & Co.';
+const description = 'Antique and classic car restoration, TIG, MIG and cast iron welding, brazing and cracked block repair. Starts with the part, not the paint. Campbell, CA.';
+const shareTitle = 'Restoration Starts With the Part, Not the Paint';
 import ContactSection from '../components/ContactSection.astro';
 ---
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} shareTitle={shareTitle}>
   <SiteHeader />
 
   <main>

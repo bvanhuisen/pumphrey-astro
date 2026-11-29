@@ -3,14 +3,16 @@ import '../styles/global.css';
 import CookieConsent from '../components/CookieConsent.astro';
 
 const {
-  title = 'When the Part Doesn\'t Exist, We Make It | Pumphrey & Co.',
-  description = 'A Campbell, CA machine shop for rare prewar and classic cars. Babbitt bearings, engine machining, cast iron welding. Call Matt: (408) 371-8030.',
+  title = 'Machine Shop & Vintage Car Restoration | Campbell, CA | Pumphrey & Co.',
+  description = 'Campbell, CA machine shop and restoration for antique, prewar and classic cars. Babbitt bearings, engine machining, cast iron welding. Call (408) 371-8030.',
+  shareTitle,
   image = '/og-image.jpg',
   imageAlt = 'Blue prewar collector car on the shop floor at Pumphrey & Co. in Campbell, California',
 } = Astro.props;
 
 const siteUrl = (Astro.site ?? new URL('https://pumphreyandco.com')).origin;
-const shareTitle = title.split(' | ')[0];
+// Share cards use the punchy headline when a page provides one, else the title without the brand suffix.
+const ogTitle = shareTitle ?? title.split(' | ')[0];
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
 const imageUrl = new URL(image, siteUrl).href;
 
@@ -43,6 +45,13 @@ const businessSchema = {
   ],
   areaServed: ['Campbell', 'Santa Clara County', 'San Francisco Bay Area'],
 };
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Pumphrey & Co.',
+  alternateName: 'Pumphrey and Co.',
+  url: `${siteUrl}/`,
+};
 const isHome = Astro.url.pathname === '/';
 ---
 <!doctype html>
@@ -60,7 +69,7 @@ const isHome = Astro.url.pathname === '/';
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Pumphrey & Co." />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content={shareTitle} />
+    <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={imageUrl} />
@@ -68,10 +77,10 @@ const isHome = Astro.url.pathname === '/';
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={shareTitle} />
+    <meta name="twitter:title" content={ogTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
-    {isHome && <script type="application/ld+json" set:html={JSON.stringify(businessSchema)} />}
+    {isHome && <script type="application/ld+json" set:html={JSON.stringify([businessSchema, websiteSchema])} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
