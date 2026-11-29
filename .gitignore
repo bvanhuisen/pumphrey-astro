@@ -25,3 +25,5 @@ pnpm-debug.log*
 
 *.zip
 .media-audit/
+
+__pycache__/
