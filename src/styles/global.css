@@ -277,6 +277,7 @@ main p, main li { max-width: var(--measure); }
   z-index: 2;
   padding: var(--hero-pt) 0 var(--section-y);
 }
+.eyebrow-place { white-space: nowrap; }
 .hero-eyebrow::before {
   content: '';
   display: inline-block;
@@ -991,7 +992,7 @@ main p, main li { max-width: var(--measure); }
 }
 .about-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(380px, 1.1fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
   gap: clamp(2.4rem, 4.5vw, 4.8rem);
   align-items: center;
 }
@@ -1578,6 +1579,7 @@ blockquote cite {
 }
 
 @media (max-width: 720px) {
+  .eyebrow-place { display: none; }
   :root { --hero-pt: 124px; }
   .header-row { min-height: 76px; gap: 1rem; }
   .brand-main { }
