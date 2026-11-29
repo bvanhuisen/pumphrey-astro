@@ -35,6 +35,11 @@
   --tracking-label: 0.08em;
 
   --measure: 65ch;
+
+  /* Spacing: one gutter, one section rhythm, one hero top offset */
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-y: clamp(3rem, 5vw, 4.5rem);
+  --hero-pt: 150px;
 }
 
 * { box-sizing: border-box; }
@@ -54,7 +59,7 @@ a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; object-fit: cover; }
 
 .shell {
-  width: min(1360px, calc(100% - 72px));
+  width: min(1360px, calc(100% - 2 * var(--gutter)));
   margin-inline: auto;
 }
 
@@ -268,7 +273,7 @@ main p, main li { max-width: var(--measure); }
 .hero-content {
   position: relative;
   z-index: 2;
-  padding: 170px 0 86px;
+  padding: var(--hero-pt) 0 var(--section-y);
 }
 .hero-eyebrow::before {
   content: '';
@@ -301,7 +306,6 @@ main p, main li { max-width: var(--measure); }
   background: #101515;
 }
 .proof-row {
-  max-width: 1180px;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-inline: auto;
@@ -327,7 +331,7 @@ main p, main li { max-width: var(--measure); }
 .services-section,
 .gallery-preview,
 .featured-builds,
-.final-cta { padding: 84px 0; }
+.final-cta { padding: var(--section-y) 0; }
 .manifesto-grid {
   display: grid;
   grid-template-columns: minmax(320px, 0.8fr) minmax(0, 1.2fr);
@@ -361,7 +365,7 @@ main p, main li { max-width: var(--measure); }
   border-block: 1px solid var(--line);
   background: var(--panel);
 }
-.gallery-preview { padding: 72px 0; }
+.gallery-preview { padding: var(--section-y) 0; }
 .split-heading {
   display: grid;
   grid-template-columns: 1fr minmax(320px, 0.5fr);
@@ -532,7 +536,7 @@ main p, main li { max-width: var(--measure); }
 .service-hero-content {
   position: relative;
   z-index: 2;
-  padding: 170px 0 78px;
+  padding: var(--hero-pt) 0 var(--section-y);
 }
 .service-hero h1 {
   max-width: 980px;
@@ -547,7 +551,7 @@ main p, main li { max-width: var(--measure); }
 
 .inner-intro,
 .machine-detail-section,
-.collector-section { padding: 78px 0; }
+.collector-section { padding: var(--section-y) 0; }
 .inner-intro {
   background: #0c1010;
   border-bottom: 1px solid var(--line);
@@ -691,13 +695,12 @@ main p, main li { max-width: var(--measure); }
 }
 
 .capability-text-section {
-  padding: 96px 0 88px;
+  padding: var(--section-y) 0;
   background: var(--panel);
   border-bottom: 1px solid var(--line);
   overflow: clip;
 }
 .capability-text-stack {
-  max-width: 1280px;
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
   gap: clamp(3rem, 6vw, 6.5rem);
@@ -749,11 +752,12 @@ main p, main li { max-width: var(--measure); }
 .capability-service {
   position: relative;
   z-index: 0;
-  padding: clamp(4.25rem, 6vw, 6.25rem) 0;
+  padding: calc(var(--section-y) * 0.8) 0;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
   isolation: isolate;
 }
+.capability-service:last-child { padding-bottom: 0; border-bottom: 0; }
 .capability-ghost-number {
   position: absolute;
   z-index: 0;
@@ -866,12 +870,11 @@ main p, main li { max-width: var(--measure); }
 }
 
 .restoration-closing-section {
-  padding: clamp(4.6rem, 7vw, 6.5rem) 0 clamp(2rem, 4vw, 3rem);
+  padding: var(--section-y) 0;
   background: #111617;
   border-top: 1px solid var(--line);
 }
 .restoration-closing-grid {
-  max-width: 1240px;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.72fr);
   gap: clamp(3rem, 6vw, 5.8rem);
@@ -989,7 +992,7 @@ main p, main li { max-width: var(--measure); }
 .careers-hero-content {
   position: relative;
   z-index: 2;
-  padding: 158px 0 74px;
+  padding: var(--hero-pt) 0 var(--section-y);
 }
 .careers-hero h1 {
   max-width: 980px;
@@ -1020,7 +1023,7 @@ main p, main li { max-width: var(--measure); }
 }
 
 .careers-trade-section {
-  padding: clamp(4.8rem, 8vw, 7.5rem) 0;
+  padding: var(--section-y) 0;
   background: #101515;
   border-block: 1px solid var(--line);
 }
@@ -1029,7 +1032,6 @@ main p, main li { max-width: var(--measure); }
   grid-template-columns: minmax(320px, 0.78fr) minmax(0, 1fr);
   gap: clamp(2.4rem, 5vw, 5.5rem);
   align-items: center;
-  max-width: 1240px;
 }
 .careers-trade-photo {
   position: relative;
@@ -1071,11 +1073,10 @@ main p, main li { max-width: var(--measure); }
 }
 
 .careers-letter-section {
-  padding: clamp(5rem, 8.5vw, 8rem) 0 clamp(2.25rem, 4vw, 3.25rem);
+  padding: var(--section-y) 0;
   background: #141a1b;
 }
 .careers-letter-grid {
-  max-width: 1180px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(300px, 0.48fr);
   gap: clamp(3rem, 7vw, 7rem);
@@ -1128,7 +1129,7 @@ main p, main li { max-width: var(--measure); }
   background: #0c1010;
 }
 .about-hero {
-  padding: 136px 0 72px;
+  padding: var(--hero-pt) 0 var(--section-y);
   background: #0b0f0f;
   border-bottom: 1px solid var(--line);
 }
@@ -1185,7 +1186,7 @@ main p, main li { max-width: var(--measure); }
 
 .about-opening,
 .about-method {
-  padding: clamp(4.4rem, 7vw, 6.6rem) 0;
+  padding: var(--section-y) 0;
 }
 .about-opening {
   background: #101515;
@@ -1227,7 +1228,7 @@ main p, main li { max-width: var(--measure); }
 }
 
 .about-profile {
-  padding: clamp(4.6rem, 7.2vw, 6.8rem) 0;
+  padding: var(--section-y) 0;
   background: #141a1b;
   border-block: 1px solid var(--line);
 }
@@ -1344,7 +1345,7 @@ main p, main li { max-width: var(--measure); }
 .gallery-hero-content {
   position: relative;
   z-index: 1;
-  padding: 136px 0 76px;
+  padding: var(--hero-pt) 0 var(--section-y);
 }
 .gallery-hero h1 {
   max-width: 780px;
@@ -1357,7 +1358,7 @@ main p, main li { max-width: var(--measure); }
   font-size: var(--text-body); line-height: var(--leading-body); letter-spacing: 0;
 }
 .gallery-intro {
-  padding: clamp(4.2rem, 6.5vw, 6.2rem) 0;
+  padding: var(--section-y) 0;
   background: #101515;
   border-bottom: 1px solid var(--line);
 }
@@ -1379,7 +1380,7 @@ main p, main li { max-width: var(--measure); }
   font-size: var(--text-body); line-height: var(--leading-body); letter-spacing: 0;
 }
 .gallery-editorial {
-  padding: clamp(4.5rem, 7vw, 7rem) 0;
+  padding: var(--section-y) 0;
   background: #0c1010;
 }
 .gallery-sequence {
@@ -1524,7 +1525,7 @@ main p, main li { max-width: var(--measure); }
 .storyline span { color: var(--accent); }
 
 .testimonial-section {
-  padding: 88px 0;
+  padding: var(--section-y) 0;
   background: #ded8cc;
   color: #1b2323;
 }
@@ -1650,7 +1651,7 @@ blockquote cite {
   .about-method-list p {
     grid-column: 2;
   }
-  .proof-row { grid-template-columns: repeat(2, 1fr); max-width: 720px; }
+  .proof-row { grid-template-columns: repeat(2, 1fr); }
   .proof-item:nth-child(2) { border-right: 0; }
   .manifesto-grid, .split-heading, .shop-character-grid, .featured-grid, .cta-grid, .inner-intro-grid, .collector-grid, .restoration-closing-grid { grid-template-columns: 1fr; }
   .manifesto-grid { align-items: start; }
@@ -1670,7 +1671,6 @@ blockquote cite {
   .gallery-large { grid-row: span 1; }
   .capability-text-stack {
     grid-template-columns: 1fr;
-    max-width: 920px;
     gap: 2.5rem;
   }
   .capability-index {
@@ -1724,17 +1724,16 @@ blockquote cite {
 }
 
 @media (max-width: 720px) {
-  .shell { width: calc(100% - 28px); }
+  :root { --hero-pt: 124px; }
   .header-row { min-height: 76px; gap: 1rem; }
   .brand-main { }
   .brand-sub { }
   .header-actions .button { min-height: 40px; padding: 0.75rem 0.8rem; }
   .mobile-nav-panel {
-    right: 14px;
-    left: 14px;
+    right: var(--gutter);
+    left: var(--gutter);
   }
   .hero { min-height: 680px; }
-  .hero-content { padding: 128px 0 54px; }
   .hero h1 { }
   .hero-actions,
   .cta-actions {
@@ -1747,32 +1746,26 @@ blockquote cite {
     width: 100%;
   }
   .service-hero { min-height: 620px; }
-  .service-hero-content { padding: 128px 0 54px; }
   .service-hero h1 { }
   .service-hero p:not(.eyebrow) { }
   .careers-hero { min-height: 620px; }
-  .careers-hero-content { padding: 128px 0 54px; }
   .careers-hero h1 { }
   .careers-hero p:not(.eyebrow) { }
   .proof-row { grid-template-columns: 1fr; }
   .proof-item { padding: 1rem 0; min-height: auto; border-right: 0; border-bottom: 1px solid var(--line); white-space: normal; }
-  .manifesto-section, .services-section, .gallery-preview, .featured-builds, .final-cta, .inner-intro, .machine-detail-section, .capability-text-section, .collector-section, .service-pullquote, .restoration-closing-section, .careers-trade-section, .careers-letter-section, .about-opening, .about-method, .about-profile, .about-closing { padding: 60px 0; }
   .about-video-section { padding: 0; }
-  .about-hero { padding: 124px 0 60px; }
   .about-hero h1 { }
   .about-hero-media { min-height: 360px; }
   .gallery-hero {
     min-height: 640px;
   }
   .gallery-hero-content {
-    padding: 128px 0 54px;
   }
   .gallery-hero h1 {
   }
   .gallery-hero p:not(.eyebrow) {
   }
   .gallery-intro,
-  .gallery-editorial { padding: 60px 0; }
   .gallery-intro h2,
   .gallery-split h2 {
   }
@@ -1861,7 +1854,6 @@ blockquote cite {
   .gallery-large { min-height: 280px; }
   .capability-index ol { grid-template-columns: 1fr; }
   .capability-index li:nth-child(odd) { border-right: 0; }
-  .capability-service { padding: 3.2rem 0; }
   .capability-ghost-number {
     top: 2.25rem;
     font-size: clamp(4.7rem, 24vw, 8rem);
