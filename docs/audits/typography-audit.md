@@ -49,35 +49,92 @@ There are 31 line-heights (0.72 to 1.75) and 18 letter-spacings. The tracking on
 
 ## Recommended system
 
-Keep Libre Baskerville for headings and Inter for body text. The skill's font-pairing database confirms that a classic serif with Inter suits this brand. Replace all sizes with these tokens:
+This system follows the project's typography rules:
+- 2 families
+- a 1.25 modular scale from a 16px root
+- 4 heading tiers plus Body, Small and Caption
+- fluid `clamp()` headings
+- a 65ch reading measure
 
-| Token | Use | Size (mobile → desktop) | Font / weight | Line height | Tracking |
-|---|---|---|---|---|---|
-| `--text-h1` | Page hero, one size site-wide | clamp(3rem, 7vw, 6.5rem) | Serif 400 | 1.0 | -0.04em |
-| `--text-h2` | Section headings | clamp(2.25rem, 4vw, 4.5rem) | Serif 400 | 1.05 | -0.035em |
-| `--text-h3` | Card and sub-section titles | clamp(1.5rem, 2.2vw, 2.25rem) | Serif 400 | 1.15 | -0.02em |
-| `--text-h4` | Phone number, pull quote, numerals | clamp(1.25rem, 1.8vw, 1.75rem) | Serif 400 | 1.2 | -0.01em |
-| `--text-lead` | Hero and intro paragraph | clamp(1.125rem, 1.3vw, 1.3rem) | Inter 400 | 1.6 | 0 |
-| `--text-body` | All other paragraphs | 1.0625rem (17px) | Inter 400 | 1.65 | 0 |
-| `--text-small` | Lists, contact details, cookie text, captions | 0.875rem (14px) | Inter 500 | 1.5 | 0 |
-| `--text-label` | Eyebrows, nav, buttons, tags (uppercase) | 0.75rem (12px) | Inter 700 | 1.2 | 0.14em |
+### Families
 
-H5 isn't needed. Nothing on the site sits below h3 except labels, and `--text-label` covers those.
+| Role | Family | Weights loaded |
+|---|---|---|
+| Headings and display | Libre Baskerville | 400 |
+| Body and UI | Inter | 400, 500, 700 |
 
-Decorative exceptions stay as-is, because they are art rather than text: the ghost numbers (`.capability-ghost-number`) and the giant quote mark.
+Google Fonts URL: `family=Libre+Baskerville&family=Inter:wght@400;500;700`. Every 800 and 900 becomes 700.
+
+### Scale
+
+The 1.25 steps from a 16px root are 16, 20, 25, 31.25, 39.06, 48.83, 61.04 and 76.29px. Every heading's minimum and maximum sits on one of these steps. Small (14px) and Caption (12px) are the fixed support sizes.
+
+```css
+:root {
+  --font-display: 'Libre Baskerville', Georgia, serif;
+  --font-body: Inter, Arial, Helvetica, sans-serif;
+
+  /* Headings: fluid, min and max on the 1.25 scale */
+  --text-display: clamp(3.052rem, 6vw + 1rem, 4.768rem);   /* 48.8 → 76.3px */
+  --text-h1:      clamp(2.441rem, 4vw + 1rem, 3.815rem);   /* 39.1 → 61.0px */
+  --text-h2:      clamp(1.953rem, 2.5vw + 1rem, 3.052rem); /* 31.3 → 48.8px */
+  --text-h3:      clamp(1.25rem, 1vw + 1rem, 1.563rem);    /* 20.0 → 25.0px */
+
+  /* Text: fixed */
+  --text-body:    1rem;      /* 16px */
+  --text-small:   0.875rem;  /* 14px */
+  --text-caption: 0.75rem;   /* 12px */
+
+  --leading-display: 1.1;
+  --leading-h1: 1.1;
+  --leading-h2: 1.15;
+  --leading-h3: 1.2;
+  --leading-body: 1.6;
+  --leading-small: 1.5;
+  --leading-caption: 1.4;
+
+  --tracking-heading: -0.02em;
+  --tracking-h3: -0.01em;
+  --tracking-label: 0.08em;  /* uppercase captions, nav, buttons */
+
+  --measure: 65ch;
+}
+```
+
+### Tier map
+
+| Tier | Size | Line height | Tracking | Current selectors that collapse into it |
+|---|---|---|---|---|
+| **Display** | 48.8 → 76.3px | 1.1 | -0.02em | Hero h1 on every page: `.hero`, `.service-hero`, `.about-hero`, `.gallery-hero`, `.careers-hero`, `.legal-content` (7 sizes → 1) |
+| **H1** | 39.1 → 61.0px | 1.1 | -0.02em | Section headlines: `.manifesto-grid`, `.section-heading`, `.inner-intro`, `.collector-grid`, `.restoration-closing-info`, `.careers-section-copy`, `.careers-letter-lead`, `.about-opening`, `.about-profile-copy`, `.gallery-intro`, `.gallery-split` |
+| **H2** | 31.3 → 48.8px | 1.15 | -0.02em | Sub-sections: `.capability-service h2`, `.capability-copy h2`, pull quotes (`blockquote`, `.service-pullquote`) |
+| **H3** | 20 → 25px | 1.2 | -0.01em | Card titles: `.service-copy h3`, `.about-method-list h3`, legal h2, the large phone number (`.contact-card a`, `.restoration-phone-action`), `.brand-main` |
+| **Body** | 16px | 1.6 | 0 | All paragraphs, hero intro copy included (about 14 sizes → 1) |
+| **Small** | 14px | 1.5 | 0 | Lists, contact details, cookie text, `.capability-index a`, `.capability-spec-list li`, `.collector-list li` |
+| **Caption** | 12px | 1.4 | +0.08em uppercase | Eyebrows, nav, buttons, text links, figcaptions, tags, `.brand-sub` (11 sizes → 1; also fixes the 9 to 11.5px text) |
+
+Decorative exceptions are not text and sit outside the scale, marked `aria-hidden`: `.capability-ghost-number`, `.quote-mark`, `.section-number`.
+
+### Measure
+
+`p, li { max-width: var(--measure); }` goes on all reading containers.
+
+Current state at 1440px:
+- No paragraph runs over 75 characters per line.
+- The home service cards and About method cards run about 35 to 38 characters, below the 45 minimum. Widen the card text column, or accept it as card copy rather than reading copy.
 
 ### Rules
 
-- **Weights:** Inter 400, 500 and 700 only. Change every 800 and 900 to 700. Load only `Inter:wght@400;500;700` and `Libre Baskerville:wght@400`; the 700 serif weight is unused.
-- **One h1 size:** delete the per-hero size overrides and the mobile h1 overrides. The single clamp handles every width.
-- **No raw sizes in components:** every `font-size` in `global.css` and in page `<style>` blocks should reference a token.
-- **Minimum size:** nothing below 12px. The mobile `.brand-sub` override at 9.3px goes.
+- Each `font-size` and `line-height` references a token. Raw values are not allowed in `global.css` or in page `<style>` blocks.
+- Delete every mobile `font-size` override in the `@media (max-width: 720px)` block. The clamps handle every width.
+- No text below 12px.
 
 ## Expected result
 
 | Property | Before | After |
 |---|---|---|
-| font-size values | 74 | 8 + 2 decorative |
-| line-height values | 31 | 6 |
-| letter-spacing values | 18 | 5 |
-| font weights in use | 4 (2 faked) | 3 (all loaded) |
+| font-size values | 74 | 7 + 3 decorative |
+| line-height values | 31 | 7 |
+| letter-spacing values | 18 | 4 (0, -0.01, -0.02, +0.08em) |
+| font weights in use | 4 (2 faked) | Serif 400; Inter 400, 500, 700 |
+| Breakpoint font overrides | 21 | 0 |
