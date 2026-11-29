@@ -5,7 +5,44 @@ import CookieConsent from '../components/CookieConsent.astro';
 const {
   title = 'Pumphrey & Co. | Engine Machine Shop & Classic Car Restoration | Campbell, CA',
   description = 'Pumphrey & Co. is a precision engine machine shop and antique auto restoration facility in Campbell, CA. Babbitt bearing work, CNC fabrication, cast iron welding, and restoration for serious collectors.',
+  image = '/og-image.jpg',
+  imageAlt = 'Blue prewar collector car on the shop floor at Pumphrey & Co. in Campbell, California',
 } = Astro.props;
+
+const siteUrl = (Astro.site ?? new URL('https://pumphreyandco.com')).origin;
+const canonical = new URL(Astro.url.pathname, siteUrl).href;
+const imageUrl = new URL(image, siteUrl).href;
+
+const businessSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'AutomotiveBusiness',
+  '@id': `${siteUrl}/#business`,
+  name: 'Pumphrey & Co.',
+  description,
+  url: `${siteUrl}/`,
+  telephone: '+1-408-371-8030',
+  email: 'matt@pumphreyandco.com',
+  image: imageUrl,
+  logo: `${siteUrl}/images/pumphrey-logo.png`,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '371 E McGlincy Ln',
+    addressLocality: 'Campbell',
+    addressRegion: 'CA',
+    postalCode: '95008',
+    addressCountry: 'US',
+  },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '17:00',
+    },
+  ],
+  areaServed: ['Campbell', 'Santa Clara County', 'San Francisco Bay Area'],
+};
+const isHome = Astro.url.pathname === '/';
 ---
 <!doctype html>
 <html lang="en">
@@ -14,6 +51,26 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#080a0a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pumphrey & Co." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    {isHome && <script type="application/ld+json" set:html={JSON.stringify(businessSchema)} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />

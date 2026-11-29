@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -12,7 +13,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main class="careers-page">
     <section class="careers-hero" aria-label="Careers at Pumphrey and Co.">
-      <img class="careers-hero-image" src="/images/shop/pumphrey-shop-wide.jpg" alt="Pumphrey and Co. workshop floor with rare cars and shop equipment" />
+      <Photo src="shop/pumphrey-shop-wide.jpg" alt="Pumphrey and Co. workshop floor with rare cars and shop equipment" class="careers-hero-image" priority sizes="100vw" />
       <div class="careers-hero-overlay"></div>
       <div class="shell careers-hero-content">
         <p class="eyebrow hero-eyebrow">Campbell, California &middot; Careers</p>
@@ -29,7 +30,7 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="careers-trade-section">
       <div class="shell careers-trade-grid">
         <figure class="careers-trade-photo">
-          <img src="/images/shop/pumphrey-shop-bench.jpg" alt="Tools, parts, and workbench inside Pumphrey and Co." loading="lazy" />
+          <Photo src="shop/pumphrey-shop-bench.jpg" alt="Tools, parts, and workbench inside Pumphrey and Co." />
         </figure>
         <div class="careers-section-copy">
           <p class="eyebrow">The shop</p>

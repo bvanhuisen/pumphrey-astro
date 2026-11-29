@@ -1,4 +1,5 @@
 ---
+import Photo from './Photo.astro';
 ---
 <section class="gallery-preview" id="work">
   <div class="shell section-heading split-heading">
@@ -10,15 +11,15 @@
 
   <div class="shell gallery-grid gallery-grid-balanced">
     <figure>
-      <img src="/images/hero/pumphrey-shop-blue-car.jpg" alt="Blue prewar collector automobile inside the Pumphrey and Co. workshop" loading="lazy" />
+      <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Blue prewar collector automobile inside the Pumphrey and Co. workshop" sizes="(max-width: 720px) 100vw, 33vw" />
       <figcaption>Concours-level restoration</figcaption>
     </figure>
     <figure>
-      <img src="/images/machine-work/machine-handwheel-detail.jpg" alt="Close detail of precision machine equipment inside the shop" loading="lazy" />
+      <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Close detail of precision machine equipment inside the shop" sizes="(max-width: 720px) 100vw, 33vw" />
       <figcaption>Machined in-house</figcaption>
     </figure>
     <figure>
-      <img src="/images/shop/pumphrey-shop-wide.jpg" alt="Wide view of the Pumphrey and Co. workshop with cars and yellow workbenches" loading="lazy" />
+      <Photo src="shop/pumphrey-shop-wide.jpg" alt="Wide view of the Pumphrey and Co. workshop with cars and yellow workbenches" sizes="(max-width: 720px) 100vw, 33vw" />
       <figcaption>A working precision shop in Campbell, California</figcaption>
     </figure>
   </div>

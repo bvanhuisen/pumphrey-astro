@@ -27,7 +27,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'shop-blue-car-overhead',
     filename: '16.jpg',
-    currentPath: '/images/hero/pumphrey-shop-blue-car.jpg',
+    currentPath: 'src/assets/images/hero/pumphrey-shop-blue-car.jpg',
     category: 'shop floor / restoration',
     recommendedUse: 'homepage-hero',
     pagePlacement: 'Homepage hero; Restoration & Fabrication hero candidate',
@@ -37,7 +37,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'shop-wide-floor',
     filename: '15.jpg',
-    currentPath: '/images/shop/pumphrey-shop-wide.jpg',
+    currentPath: 'src/assets/images/shop/pumphrey-shop-wide.jpg',
     category: 'shop floor',
     recommendedUse: 'careers-hero',
     pagePlacement: 'Careers hero or shop-environment support',
@@ -47,7 +47,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'shop-bench-yellow-fixture',
     filename: '18.jpg',
-    currentPath: '/images/shop/pumphrey-shop-bench.jpg',
+    currentPath: 'src/assets/images/shop/pumphrey-shop-bench.jpg',
     category: 'shop equipment / fabrication',
     recommendedUse: 'homepage-section',
     pagePlacement: 'Restoration pathway, Careers shop section, controlled gallery proof',
@@ -57,7 +57,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'black-prewar-shop',
     filename: '19.jpg',
-    currentPath: '/images/restoration/black-prewar-shop.jpg',
+    currentPath: 'src/assets/images/restoration/black-prewar-shop.jpg',
     category: 'restoration / collector car',
     recommendedUse: 'service-hero',
     pagePlacement: 'Restoration & Fabrication support or homepage gallery proof',
@@ -67,7 +67,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'machine-handwheel-detail',
     filename: '25.jpg',
-    currentPath: '/images/machine-work/machine-handwheel-detail.jpg',
+    currentPath: 'src/assets/images/machine-work/machine-handwheel-detail.jpg',
     category: 'machine detail',
     recommendedUse: 'service-hero',
     pagePlacement: 'Engine & Machine Work hero, homepage pathway, gallery proof',
@@ -77,7 +77,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'vintage-racer-wheel',
     filename: '5.jpg',
-    currentPath: '/images/wheels/vintage-racer-wheel.jpg',
+    currentPath: 'src/assets/images/wheels/vintage-racer-wheel.jpg',
     category: 'wheel / specialty service',
     recommendedUse: 'service-hero',
     pagePlacement: 'Specialty Services hero and homepage Specialty pathway',
@@ -87,7 +87,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'black-prewar-front',
     filename: '11.jpg',
-    currentPath: '/images/gallery/black-prewar-front.jpg',
+    currentPath: 'src/assets/images/gallery/black-prewar-front.jpg',
     category: 'collector car',
     recommendedUse: 'gallery',
     pagePlacement: 'Homepage tight gallery proof or future Gallery',
@@ -97,7 +97,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'classic-convertible-detail',
     filename: '2.jpg',
-    currentPath: '/images/gallery/classic-convertible-detail.jpg',
+    currentPath: 'src/assets/images/gallery/classic-convertible-detail.jpg',
     category: 'collector car detail',
     recommendedUse: 'gallery',
     pagePlacement: 'Future Gallery or About heritage proof',
@@ -107,7 +107,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'black-prewar-plate',
     filename: '9.jpg',
-    currentPath: '/images/gallery/black-prewar-plate.jpg',
+    currentPath: 'src/assets/images/gallery/black-prewar-plate.jpg',
     category: 'collector car',
     recommendedUse: 'gallery',
     pagePlacement: 'Future Gallery or homepage visual proof',
@@ -117,7 +117,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'black-packard-profile',
     filename: 'mobile.jpg',
-    currentPath: '/images/gallery/black-packard-profile.jpg',
+    currentPath: 'src/assets/images/gallery/black-packard-profile.jpg',
     category: 'collector car / heritage',
     recommendedUse: 'about-section',
     pagePlacement: 'Future About page or heritage detail',
@@ -127,7 +127,7 @@ export const mediaInventory: MediaInventoryItem[] = [
   {
     id: 'packard-heritage-texture',
     filename: 'parallax2.jpg',
-    currentPath: '/images/shop/packard-heritage-texture.jpg',
+    currentPath: 'src/assets/images/shop/packard-heritage-texture.jpg',
     category: 'heritage texture',
     recommendedUse: 'texture',
     pagePlacement: 'Future About texture/detail only',

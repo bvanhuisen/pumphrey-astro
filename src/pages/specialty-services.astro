@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -11,7 +12,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main>
     <section class="service-hero" aria-label="Specialty services">
-      <img class="service-hero-image" src="/images/wheels/vintage-racer-wheel.jpg" alt="Raw aluminum vintage race car inside the Pumphrey and Co. workshop" />
+      <Photo src="wheels/vintage-racer-wheel.jpg" alt="Raw aluminum vintage race car inside the Pumphrey and Co. workshop" class="service-hero-image" priority sizes="100vw" />
       <div class="service-hero-overlay"></div>
       <div class="shell service-hero-content">
         <p class="eyebrow hero-eyebrow">Campbell, California &middot; Specialty Services</p>

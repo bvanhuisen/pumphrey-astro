@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import ProofBar from '../components/ProofBar.astro';
@@ -48,7 +49,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main>
     <section class="hero" aria-label="Pumphrey and Co. homepage hero">
-      <img class="hero-image" src="/images/hero/pumphrey-shop-blue-car.jpg" alt="Overhead view of rare collector car work inside the Pumphrey and Co. machine shop in Campbell, California" />
+      <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Overhead view of rare collector car work inside the Pumphrey and Co. machine shop in Campbell, California" class="hero-image" priority sizes="100vw" />
       <div class="hero-overlay"></div>
       <div class="shell hero-content">
         <p class="eyebrow hero-eyebrow">Campbell, California - Machine shop first</p>

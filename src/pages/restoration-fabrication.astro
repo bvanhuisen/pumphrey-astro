@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -11,7 +12,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main>
     <section class="service-hero" aria-label="Restoration and fabrication">
-      <img class="service-hero-image" src="/images/restoration/black-prewar-shop.jpg" alt="Black prewar collector automobile inside the Pumphrey and Co. workshop" />
+      <Photo src="restoration/black-prewar-shop.jpg" alt="Black prewar collector automobile inside the Pumphrey and Co. workshop" class="service-hero-image" priority sizes="100vw" />
       <div class="service-hero-overlay"></div>
       <div class="shell service-hero-content">
         <p class="eyebrow hero-eyebrow">Campbell, California &middot; Restoration &amp; Fabrication</p>

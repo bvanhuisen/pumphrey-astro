@@ -1,9 +1,10 @@
 ---
+import Photo from './Photo.astro';
 const { number, title, text, href, image, alt, label } = Astro.props;
 ---
 <article class="service-feature">
   <a href={href} class="service-image-link" aria-label={`View ${title}`}>
-    <img src={image} alt={alt} loading="lazy" />
+    <Photo src={image.replace('/images/', '')} alt={alt} sizes="(max-width: 720px) 100vw, 33vw" />
   </a>
   <div class="service-copy">
     <div class="service-kicker"><span>{number}</span>{label}</div>

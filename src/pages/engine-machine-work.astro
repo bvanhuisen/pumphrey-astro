@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -11,7 +12,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main>
     <section class="service-hero service-hero-machine" aria-label="Engine and machine work">
-      <img class="service-hero-image" src="/images/machine-work/machine-handwheel-detail.jpg" alt="Machine tool detail inside the Pumphrey and Co. shop" />
+      <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Machine tool detail inside the Pumphrey and Co. shop" class="service-hero-image" priority sizes="100vw" />
       <div class="service-hero-overlay"></div>
       <div class="shell service-hero-content">
         <p class="eyebrow hero-eyebrow">Campbell, California - Engine machine shop</p>

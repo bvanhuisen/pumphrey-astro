@@ -1,4 +1,8 @@
 ---
+import Photo from '../components/Photo.astro';
+import { getImage } from 'astro:assets';
+import posterSource from '../assets/images/shop/pumphrey-shop-bench.jpg';
+const poster = await getImage({ src: posterSource, width: 1280, format: 'webp', quality: 70 });
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -23,7 +27,7 @@ import ContactSection from '../components/ContactSection.astro';
           </div>
         </div>
         <figure class="about-hero-media">
-          <img src="/images/restoration/black-prewar-shop.jpg" alt="Prewar automobile and restoration work inside the Pumphrey and Co. shop" />
+          <Photo src="restoration/black-prewar-shop.jpg" alt="Prewar automobile and restoration work inside the Pumphrey and Co. shop" priority />
         </figure>
       </div>
     </section>
@@ -70,7 +74,7 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="about-profile">
       <div class="shell about-profile-grid">
         <figure class="about-profile-image">
-          <img src="/images/machine-work/machine-handwheel-detail.jpg" alt="Machine controls inside the Pumphrey and Co. shop" loading="lazy" />
+          <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Machine controls inside the Pumphrey and Co. shop" />
         </figure>
         <div class="about-profile-copy">
           <p class="eyebrow">Shop profile</p>
@@ -83,8 +87,7 @@ import ContactSection from '../components/ContactSection.astro';
 
     <section class="about-video-section" id="inside-the-shop">
       <div class="about-video-frame">
-        <video controls autoplay muted loop playsinline preload="metadata" poster="/images/shop/pumphrey-shop-bench.jpg">
-          <source src="/video/pumphrey-shop-short.webm" type="video/webm" />
+        <video controls autoplay muted loop playsinline preload="metadata" poster={poster.src} width="1280" height="720">
           <source src="/video/pumphrey-shop-short.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
@@ -95,4 +98,11 @@ import ContactSection from '../components/ContactSection.astro';
       Call Matt directly. He can usually tell you quickly whether the project is a good fit and what the right approach should be.
     </ContactSection>
   </main>
+  <script is:inline>
+    // Respect reduced-motion: no autoplay.
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const v = document.querySelector('.about-video-frame video');
+      if (v) { v.removeAttribute('autoplay'); v.pause(); }
+    }
+  </script>
 </BaseLayout>

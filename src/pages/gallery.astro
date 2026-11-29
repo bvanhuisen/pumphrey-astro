@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
@@ -12,7 +13,7 @@ import ContactSection from '../components/ContactSection.astro';
 
   <main class="gallery-page">
     <section class="gallery-hero" aria-label="Pumphrey and Co. portfolio">
-      <img class="gallery-hero-image" src="/images/gallery/black-prewar-front.jpg" alt="Black prewar automobile inside the Pumphrey and Co. shop" />
+      <Photo src="gallery/black-prewar-front.jpg" alt="Black prewar automobile inside the Pumphrey and Co. shop" class="gallery-hero-image" priority sizes="100vw" />
       <div class="gallery-hero-overlay"></div>
       <div class="shell gallery-hero-content">
         <p class="eyebrow hero-eyebrow">Portfolio</p>
@@ -38,7 +39,7 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="gallery-editorial" aria-label="Selected Pumphrey and Co. work">
       <div class="shell gallery-sequence">
         <figure class="gallery-feature-image">
-          <img src="/images/hero/pumphrey-shop-blue-car.jpg" alt="Rare prewar automobiles and shop equipment inside Pumphrey and Co." loading="lazy" />
+          <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Rare prewar automobiles and shop equipment inside Pumphrey and Co." />
           <figcaption>Rare-car problem solving</figcaption>
         </figure>
 
@@ -49,39 +50,39 @@ import ContactSection from '../components/ContactSection.astro';
             <p>Machine work, metal repair, careful fitting, and mechanical judgment all happen before the car looks finished.</p>
           </div>
           <figure>
-            <img src="/images/shop/pumphrey-shop-bench.jpg" alt="Engine parts and tooling on a yellow shop table" loading="lazy" />
+            <Photo src="shop/pumphrey-shop-bench.jpg" alt="Engine parts and tooling on a yellow shop table" />
             <figcaption>Shop process</figcaption>
           </figure>
         </div>
 
         <div class="gallery-detail-row" aria-label="Machine and collector car details">
           <figure>
-            <img src="/images/machine-work/machine-handwheel-detail.jpg" alt="Close detail of machine controls inside the shop" loading="lazy" />
+            <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Close detail of machine controls inside the shop" />
             <figcaption>Machine work</figcaption>
           </figure>
           <figure>
-            <img src="/images/gallery/classic-convertible-detail.jpg" alt="Classic convertible detail inside the shop" loading="lazy" />
+            <Photo src="gallery/classic-convertible-detail.jpg" alt="Classic convertible detail inside the shop" />
             <figcaption>Prewar restoration</figcaption>
           </figure>
         </div>
 
         <div class="gallery-proof-band" aria-label="Shop proof images">
           <figure>
-            <img src="/images/wheels/vintage-racer-wheel.jpg" alt="Raw aluminum vintage racer inside the shop" loading="lazy" />
+            <Photo src="wheels/vintage-racer-wheel.jpg" alt="Raw aluminum vintage racer inside the shop" />
             <figcaption>Specialty work</figcaption>
           </figure>
           <figure>
-            <img src="/images/restoration/black-prewar-shop.jpg" alt="Prewar automobiles and restoration work inside the Pumphrey and Co. shop" loading="lazy" />
+            <Photo src="restoration/black-prewar-shop.jpg" alt="Prewar automobiles and restoration work inside the Pumphrey and Co. shop" />
             <figcaption>Shop restoration</figcaption>
           </figure>
           <figure>
-            <img src="/images/gallery/black-prewar-plate.jpg" alt="Prewar automobiles grouped inside the shop" loading="lazy" />
+            <Photo src="gallery/black-prewar-plate.jpg" alt="Prewar automobiles grouped inside the shop" />
             <figcaption>Prewar restoration</figcaption>
           </figure>
         </div>
 
         <figure class="gallery-feature-image">
-          <img src="/images/shop/pumphrey-shop-wide.jpg" alt="Wide view of the Pumphrey and Co. shop with cars and equipment" loading="lazy" />
+          <Photo src="shop/pumphrey-shop-wide.jpg" alt="Wide view of the Pumphrey and Co. shop with cars and equipment" />
           <figcaption>Shop process</figcaption>
         </figure>
       </div>
