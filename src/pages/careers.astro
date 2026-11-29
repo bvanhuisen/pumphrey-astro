@@ -4,6 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 
 const title = 'Careers | Pumphrey & Co. | Campbell, CA';
 const description = 'Pumphrey & Co. in Campbell, California is hiring for rare antique, prewar, vintage, and classic automobile machining, fabrication, welding, and mechanical restoration work.';
+import ContactSection from '../components/ContactSection.astro';
 ---
 
 <BaseLayout title={title} description={description}>
@@ -44,28 +45,15 @@ const description = 'Pumphrey & Co. in Campbell, California is hiring for rare a
       </div>
     </section>
 
-    <section class="careers-letter-section" id="contact">
-      <div class="shell careers-letter-grid">
-        <div class="careers-section-copy careers-letter-lead">
-          <p class="eyebrow">How to reach out</p>
-          <h2>Tell us what you can do.</h2>
-          <p>We are not using an application form. Email Matt directly with your experience, the kind of work you have done, and why this shop interests you. Include a resume or examples of your work if you have them.</p>
-          <ul class="careers-tags" aria-label="Application requirements">
+    <ContactSection eyebrow="How to reach out" heading="Tell us what you can do." primary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }} secondary={{ label: 'Call the shop', href: 'tel:4083718030' }}>
+      We are not using an application form. Email Matt directly with your experience, the kind of work you have done, and why this shop interests you. Include a resume or examples of your work if you have them.
+      <Fragment slot="extra">
+        <ul class="careers-tags" aria-label="Application requirements">
             <li>Write directly</li>
             <li>Share your experience</li>
             <li>Real applicants only</li>
           </ul>
-        </div>
-
-        <aside class="careers-apply-panel" aria-label="Apply directly">
-          <p class="eyebrow">Apply directly</p>
-          <a class="button button-accent" href="mailto:matt@pumphreyandco.com">Email Matt</a>
-          <div class="careers-phone-secondary">
-            <span>Secondary</span>
-            <a href="tel:4083718030">Call the shop</a>
-          </div>
-        </aside>
-      </div>
-    </section>
+      </Fragment>
+    </ContactSection>
   </main>
 </BaseLayout>

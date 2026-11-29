@@ -4,6 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 
 const title = 'Specialty Services | Tire & Wheel Work, Tire Shaving & Vintage AC | Pumphrey & Co.';
 const description = 'Specialty services for antique, prewar, vintage, and classic automobiles in Campbell, CA. Tire and wheel service, wheel restoration, tire shaving, and automotive air conditioning.';
+import ContactSection from '../components/ContactSection.astro';
 ---
 <BaseLayout title={title} description={description}>
   <SiteHeader />
@@ -104,36 +105,9 @@ const description = 'Specialty services for antique, prewar, vintage, and classi
       </div>
     </section>
 
-    <section class="restoration-closing-section" id="contact">
-      <div class="shell restoration-closing-grid">
-        <div class="restoration-closing-info">
-          <p class="eyebrow">Who We Serve</p>
-          <h2>For the details that decide whether the car actually works.</h2>
-          <p>Pumphrey &amp; Co. works with serious collectors, caretakers, and owners of antique, vintage, prewar, brass-era, and classic automobiles throughout Campbell, Santa Clara County, the Bay Area, Palo Alto, Los Gatos, Saratoga, and Atherton.</p>
-        </div>
-
-        <div class="restoration-closing-cta">
-          <div class="restoration-contact-primary">
-            <p class="restoration-contact-label">Start with the shop</p>
-            <a class="restoration-phone-action" href="tel:4083718030">(408) 371-8030</a>
-          </div>
-          <div class="restoration-contact-meta" aria-label="Shop contact details">
-            <div class="restoration-contact-detail">
-              <span>Address</span>
-              <p>371 E McGlincy Ln<br />Campbell, CA 95008</p>
-            </div>
-            <div class="restoration-contact-detail">
-              <span>Hours</span>
-              <!-- Hours need Matt confirmation before launch. -->
-              <p>Monday-Friday<br />9:00 AM-5:00 PM</p>
-            </div>
-          </div>
-          <a class="restoration-logo-signature" href="/" aria-label="Pumphrey & Co. home">
-            <img src="/images/pumphrey-logo.png" alt="Pumphrey & Co. Restoration & Services" loading="lazy" />
-          </a>
-        </div>
-      </div>
-    </section>
+    <ContactSection eyebrow="Who We Serve" heading="For the details that decide whether the car actually works.">
+      Pumphrey & Co. works with serious collectors, caretakers, and owners of antique, vintage, prewar, brass-era, and classic automobiles throughout Campbell, Santa Clara County, the Bay Area, Palo Alto, Los Gatos, Saratoga, and Atherton.
+    </ContactSection>
   </main>
 
   <script is:inline>

@@ -4,6 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 
 const title = 'Gallery | Pumphrey & Co. | Campbell, CA';
 const description = 'A working look at rare cars, machine work, metal repair, and restoration inside Pumphrey & Co. in Campbell, California.';
+import ContactSection from '../components/ContactSection.astro';
 ---
 
 <BaseLayout title={title} description={description}>
@@ -86,32 +87,8 @@ const description = 'A working look at rare cars, machine work, metal repair, an
       </div>
     </section>
 
-    <section class="restoration-closing-section gallery-closing" id="contact">
-      <div class="shell restoration-closing-grid">
-        <div class="restoration-closing-info">
-          <p class="eyebrow">Have a serious project?</p>
-          <h2>Start with the problem.</h2>
-          <p>Call Matt directly. If the car, part, or repair is a fit for the shop, he can usually tell you the right next step.</p>
-        </div>
-
-        <div class="restoration-closing-cta">
-          <div class="restoration-contact-primary">
-            <p class="restoration-contact-label">Start with the shop</p>
-            <a class="restoration-phone-action" href="tel:4083718030">(408) 371-8030</a>
-          </div>
-          <div class="restoration-contact-meta" aria-label="Shop contact details">
-            <div class="restoration-contact-detail">
-              <span>Address</span>
-              <p>371 E McGlincy Ln<br />Campbell, CA 95008</p>
-            </div>
-            <div class="restoration-contact-detail">
-              <span>Hours</span>
-              <!-- Hours need Matt confirmation before launch. -->
-              <p>Monday-Friday<br />9:00 AM-5:00 PM</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <ContactSection eyebrow="Have a serious project?" heading="Start with the problem.">
+      Call Matt directly. If the car, part, or repair is a fit for the shop, he can usually tell you the right next step.
+    </ContactSection>
   </main>
 </BaseLayout>

@@ -41,6 +41,7 @@ const serviceFeatures = [
     text: 'Cast iron welding, tire shaving, vintage automotive air conditioning, wheel work, and odd shop problems that do not fit a standard menu.',
   },
 ];
+import ContactSection from '../components/ContactSection.astro';
 ---
 <BaseLayout>
   <SiteHeader />
@@ -91,27 +92,8 @@ const serviceFeatures = [
 
     <GalleryPreview />
 
-    <section class="final-cta" id="contact">
-      <div class="shell cta-grid">
-        <div>
-          <p class="eyebrow">Start with a phone call</p>
-          <h2>Have a car nobody else knows how to fix?</h2>
-          <p>Call or send Matt a message. He can quickly tell you whether your project is a good fit and what the right next step should be.</p>
-          <div class="cta-actions">
-            <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
-            <a class="button button-ghost" href="mailto:matt@pumphreyandco.com">Contact Matt</a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <img src="/images/pumphrey-logo.png" alt="Pumphrey and Co. Restoration and Services logo" loading="lazy" />
-          <address>
-            <a href="tel:4083718030">(408) 371-8030</a>
-            <span>371 E McGlincy Ln<br />Campbell, CA 95008</span>
-            <!-- Hours need Matt confirmation before launch. -->
-            <span>Monday-Friday<br />9:00 AM-5:00 PM</span>
-          </address>
-        </div>
-      </div>
-    </section>
+    <ContactSection eyebrow="Start with a phone call" heading="Have a car nobody else knows how to fix?">
+      Call or send Matt a message. He can quickly tell you whether your project is a good fit and what the right next step should be.
+    </ContactSection>
   </main>
 </BaseLayout>
