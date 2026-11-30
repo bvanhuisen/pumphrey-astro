@@ -7,10 +7,10 @@ import ServiceFeature from '../components/ServiceFeature.astro';
 import GalleryPreview from '../components/GalleryPreview.astro';
 
 const proofItems = [
-  'Concours-Level Work',
-  'Prewar to 1970s',
-  'Machined In House',
-  'Led by Matt Pumphrey',
+  'Full restorations',
+  'Engine machining',
+  'Specialty services',
+  'Prewar through the 1970s',
 ];
 
 const serviceFeatures = [
@@ -44,7 +44,7 @@ const serviceFeatures = [
 ];
 import ContactSection from '../components/ContactSection.astro';
 ---
-<BaseLayout shareTitle="When the Part Doesn't Exist, We Make It">
+<BaseLayout title="Vintage Car Restoration &amp; Machine Shop in Campbell, CA · Pumphrey &amp; Co." description="Full builds, engine machining and specialty work for brass era cars through 1970s classics. Call Matt Pumphrey in Campbell at (408) 371-8030." shareTitle="When the part doesn’t exist, we make it.">
   <SiteHeader />
 
   <main>
@@ -52,12 +52,12 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Overhead view of rare collector car work inside the Pumphrey and Co. machine shop in Campbell, California" class="hero-image" priority sizes="100vw" />
       <div class="hero-overlay"></div>
       <div class="shell hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Old cars, hard problems</p>
-        <h1>When the part doesn't exist, we make it.</h1>
-        <p class="hero-lede">A cracked block, worn Babbitt bearings, a rim size nobody makes. Pumphrey &amp; Co. restores prewar, antique and classic cars in Campbell, and builds the parts you can't buy.</p>
+        <p class="eyebrow hero-eyebrow">Campbell, California</p>
+        <h1>When the part doesn’t exist, we make it.</h1>
+        <p class="hero-lede">Matt Pumphrey restores vintage cars and takes on full builds, from brass era tourers to 1970s classics. You can also bring him a single job, whether it’s a worn Babbitt bearing or a fitting nobody makes anymore.</p>
         <div class="hero-actions">
           <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
-          <a class="button button-ghost" href="#services">View Services</a>
+          <a class="button button-ghost" href="#services">View services</a>
         </div>
       </div>
     </section>
@@ -67,11 +67,10 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="manifesto-section">
       <div class="shell manifesto-grid">
         <div>
-          <p class="eyebrow">The shop</p>
-          <h2>We make the part, then restore the car.</h2>
+          <h2>What do you want to do with the car?</h2>
         </div>
         <div class="manifesto-copy">
-          <p>Worn castings, failed bearings and shafts that are no longer true are the daily work. Pumphrey &amp; Co. repairs them or machines new ones, then builds the car back around them.</p>
+          <p>You might want to drive it all summer with the body exactly as it is. You might want it ready for concours judging. Matt works with you to decide what to keep, what to repair and how far to take the restoration.</p>
         </div>
       </div>
     </section>
@@ -79,10 +78,8 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="services-section" id="services">
       <div class="shell section-heading split-heading">
         <div>
-          <p class="eyebrow">The work</p>
-          <h2>Where old cars break down.</h2>
+          <h2>What the shop can do for you</h2>
         </div>
-        <p>Engines wear out, metal cracks, and wheels outlive the sizes they were made in. Pick the one that sounds like yours.</p>
       </div>
 
       <div class="shell service-stack">
@@ -92,8 +89,8 @@ import ContactSection from '../components/ContactSection.astro';
 
     <GalleryPreview />
 
-    <ContactSection eyebrow="Start with a phone call" heading="Have a car nobody else knows how to fix?">
-      Call Matt and describe the problem. He will tell you on the phone whether the shop can fix it, and what to do first.
+    <ContactSection heading="What are you working on?" primary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }} secondary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }}>
+      Call Matt with the year and make of your car and the work you have in mind. If a part is holding things up, email him a photo.
     </ContactSection>
   </main>
 </BaseLayout>

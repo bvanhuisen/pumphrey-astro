@@ -3,9 +3,9 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Vintage Car Restoration & Welding in Campbell, CA | Pumphrey & Co.';
-const description = 'Antique and classic car restoration, TIG, MIG and cast iron welding, brazing and cracked block repair. Starts with the part, not the paint. Campbell, CA.';
-const shareTitle = 'Restoration Starts With the Part, Not the Paint';
+const title = 'Classic Car Restoration & Fabrication · Campbell, CA';
+const description = 'Full and partial classic car restoration in Campbell, including mechanical work, TIG and MIG welding, cast iron welding and brazing.';
+const shareTitle = 'Full builds and partial restorations';
 import ContactSection from '../components/ContactSection.astro';
 ---
 <BaseLayout title={title} description={description} shareTitle={shareTitle}>
@@ -16,12 +16,12 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="restoration/black-prewar-shop.jpg" alt="Black prewar collector automobile inside the Pumphrey and Co. workshop" class="service-hero-image" priority sizes="100vw" />
       <div class="service-hero-overlay"></div>
       <div class="shell service-hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Welding and fabrication</p>
-        <h1>Restored to be driven, not trailered.</h1>
-        <p>Welding, brazing and fabrication that bring a rare car back to concours level, with the engine, driveline and cooling sorted so it can be driven.</p>
+        <p class="eyebrow hero-eyebrow">Vintage car restoration</p>
+        <h1>Full builds and partial restorations</h1>
+        <p>Matt restores antique and classic cars for the road and the concours field. His Campbell shop handles complete builds, including engine and driveline work, metal fabrication and repairs to the original castings.</p>
         <div class="hero-actions">
           <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
-          <a class="button button-ghost" href="#capabilities">View Capabilities</a>
+          <a class="button button-ghost" href="#capabilities">Restoration services</a>
         </div>
       </div>
     </section>
@@ -29,12 +29,10 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="inner-intro">
       <div class="shell inner-intro-grid">
         <div>
-          <p class="eyebrow">Restoration &amp; fabrication</p>
-          <h2>Restoration starts underneath the finish.</h2>
+          <h2>What stays with the car?</h2>
         </div>
         <div class="inner-copy">
-          <p>A beautiful car can still be wrong underneath. Paint, chrome, and upholstery only matter if the structure, mechanical systems, welds, castings, and details beneath them were handled correctly.</p>
-          <p>At Pumphrey &amp; Co., restoration is built from the mechanical work outward. We take apart what needs to come apart, repair what can be saved, fabricate what no longer exists, and put the car back together.</p>
+          <p>Before teardown, Matt goes over the car with you. A sound original panel may belong right where it is. A crack in an engine block deserves a closer look before you give up on the casting.</p>
         </div>
       </div>
     </section>
@@ -55,9 +53,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="automotive-restoration" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">01</span>
             <p class="eyebrow">Automotive Restoration</p>
-            <h2>Full restoration, taken down to the last component.</h2>
-            <p>A full restoration pulls the car apart completely, finds every problem, and addresses each one before anything goes back together.</p>
-            <p>Worn castings, failed systems, parts that were wrong the last time someone touched them. We work through all of it, and the car that comes out is correct underneath.</p>
+            <h2>Restoring the complete car</h2>
+            <p>We take the car apart and inspect the pieces as they come off. Worn parts go to the machine shop for repair or reproduction. The car goes back together with the period details and finish you agreed on with Matt.</p>
             <ul class="capability-spec-list" aria-label="Automotive restoration capabilities">
               <li>Complete Teardown</li>
               <li>Period-Correct Work</li>
@@ -68,9 +65,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="mechanical-restoration" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">02</span>
             <p class="eyebrow">Mechanical Restoration</p>
-            <h2>The car has to run as well as it looks.</h2>
-            <p>Plenty of beautiful cars do not drive. The body is done, the chrome is perfect, and the mechanicals were never sorted. That is what we care about most.</p>
-            <p>Engine, driveline, fuel and cooling, the systems that decide whether the car moves or just sits. We bring the mechanical side back to where the car can be driven and trusted, not trailered to shows and hoped over.</p>
+            <h2>Getting the car back on the road</h2>
+            <p>If the body and interior are sound, the work can stay with the engine and driveline. We also go through the fuel and cooling systems to get the car back into regular use.</p>
             <ul class="capability-spec-list" aria-label="Mechanical restoration capabilities">
               <li>Engine &amp; Driveline</li>
               <li>Systems Sorted</li>
@@ -81,9 +77,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="tig-mig-welding" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">03</span>
             <p class="eyebrow">TIG &amp; MIG Welding</p>
-            <h2>The right weld for the metal in front of us.</h2>
-            <p>Welding an old car takes knowing which process the job calls for: TIG when the work needs precision and control, MIG when it is the right tool for the repair.</p>
-            <p>Thin vintage sheet metal, structural pieces, brackets that someone has to make from nothing. We read the material, the thickness, and the stress it will see, then weld it so it holds and so it disappears.</p>
+            <h2>Sheet metal and structural repairs</h2>
+            <p>A thin body panel and a load bearing bracket call for different welds. We use TIG or MIG according to the metal, its thickness and the work the finished piece has to do.</p>
             <ul class="capability-spec-list" aria-label="TIG and MIG welding capabilities">
               <li>TIG Precision</li>
               <li>MIG Fabrication</li>
@@ -94,9 +89,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="cast-iron-welding-brazing" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">04</span>
             <p class="eyebrow">Cast Iron Welding &amp; Brazing</p>
-            <h2>Cracked a vintage block? Most shops are done. We are not.</h2>
-            <p>Cast iron is where a lot of restorations end, because welding it wrong destroys the part for good. A cracked block, a broken manifold, a damaged housing that has not been manufactured since before the war.</p>
-            <p>Throwing it away usually is not an option, because there is nothing to replace it with. So we weld it. Cast iron welding and brazing done with the heat control and patience the material demands, to save the part that cannot be bought.</p>
+            <h2>Can a cracked block be repaired?</h2>
+            <p>A crack in the original block can leave you looking for an engine nobody makes anymore. Matt inspects the casting to see whether welding or brazing can save it. The shop also repairs broken manifolds and housings.</p>
             <ul class="capability-spec-list" aria-label="Cast iron welding and brazing capabilities">
               <li>Cracked Blocks</li>
               <li>Brazing</li>
@@ -107,8 +101,8 @@ import ContactSection from '../components/ContactSection.astro';
       </div>
     </section>
 
-    <ContactSection eyebrow="Who We Serve" heading="For cars that need more than cosmetic restoration.">
-      Pumphrey & Co. works with serious collectors, caretakers, and owners of antique, vintage, prewar, brass-era, and classic automobiles throughout Campbell, Santa Clara County, the Bay Area, Palo Alto, Los Gatos, Saratoga, and Atherton.
+    <ContactSection heading="Talk through the restoration" primary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }} secondary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }}>
+      Tell Matt how you use the car and where you’d like the work to stop. Photos of the body, interior and engine help him see what you’re starting with.
     </ContactSection>
   </main>
 

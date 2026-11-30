@@ -3,9 +3,9 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Gallery: Vintage Cars & Machine Work in Campbell, CA | Pumphrey & Co.';
-const description = 'Photos of rare cars, machine work and metal repair from inside the Pumphrey & Co. shop in Campbell, CA. Prewar, antique and classic automobiles.';
-const shareTitle = 'Proof From the Shop Floor';
+const title = 'Vintage Car Restoration Photos · Pumphrey & Co.';
+const description = 'Inside Matt Pumphrey’s Campbell shop, including prewar cars, a bare aluminum racer and engine parts on the workbench.';
+const shareTitle = 'Vintage cars in the Campbell shop';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
@@ -17,11 +17,11 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="gallery/black-prewar-front.jpg" alt="Black prewar automobile inside the Pumphrey and Co. shop" class="gallery-hero-image" priority sizes="100vw" />
       <div class="gallery-hero-overlay"></div>
       <div class="shell gallery-hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Photos from the shop</p>
-        <h1>Proof from the shop floor.</h1>
-        <p>Rare cars, machine work and metal repair, photographed on the floor of the Campbell shop where the work gets done.</p>
+        <p class="eyebrow hero-eyebrow">Campbell workshop</p>
+        <h1>Vintage cars in the Campbell shop</h1>
+        <p>Look closely at the black prewar car. It still wears a 1914 Pennsylvania plate.</p>
         <div class="hero-actions">
-          <a class="button button-accent" href="#gallery-work">View the Work</a>
+          <a class="button button-accent" href="#gallery-work">Browse photos</a>
           <a class="button button-ghost" href="tel:4083718030">Call Matt</a>
         </div>
       </div>
@@ -30,10 +30,9 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="gallery-intro" id="gallery-work">
       <div class="shell gallery-intro-grid">
         <div>
-          <p class="eyebrow">Working archive</p>
-          <h2>A look at what moves through the shop.</h2>
+          <h2>Prewar cars in for restoration</h2>
         </div>
-        <p>This is a working look at the kind of cars, parts, and problems that move through Pumphrey &amp; Co.</p>
+        <p>The cars share the floor with the machines Matt uses to make parts for them.</p>
       </div>
     </section>
 
@@ -41,56 +40,55 @@ import ContactSection from '../components/ContactSection.astro';
       <div class="shell gallery-sequence">
         <figure class="gallery-feature-image">
           <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Rare prewar automobiles and shop equipment inside Pumphrey and Co." />
-          <figcaption>Rare-car problem solving</figcaption>
+          <figcaption>Prewar cars beside the shop equipment</figcaption>
         </figure>
 
         <div class="gallery-split">
           <div>
-            <p class="eyebrow">Finished work starts underneath</p>
-            <h2>Machine work comes before the finish.</h2>
-            <p>Machine work, metal repair, careful fitting, and mechanical judgment all happen before the car looks finished.</p>
+            <h2>A closer look at the work</h2>
+            <p>The racer is in bare aluminum. On the yellow bench, you can see the engine parts laid out with the tooling.</p>
           </div>
           <figure>
             <Photo src="shop/pumphrey-shop-bench.jpg" alt="Engine parts and tooling on a yellow shop table" />
-            <figcaption>Shop process</figcaption>
+            <figcaption>Engine parts and tooling on the yellow bench</figcaption>
           </figure>
         </div>
 
         <div class="gallery-detail-row" aria-label="Machine and collector car details">
           <figure>
             <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Close detail of machine controls inside the shop" />
-            <figcaption>Machine work</figcaption>
+            <figcaption>Machine controls</figcaption>
           </figure>
           <figure>
             <Photo src="gallery/classic-convertible-detail.jpg" alt="Classic convertible detail inside the shop" />
-            <figcaption>Prewar restoration</figcaption>
+            <figcaption>Detail of a classic convertible</figcaption>
           </figure>
         </div>
 
         <div class="gallery-proof-band" aria-label="Shop proof images">
           <figure>
             <Photo src="wheels/vintage-racer-wheel.jpg" alt="Raw aluminum vintage racer inside the shop" />
-            <figcaption>Specialty work</figcaption>
+            <figcaption>Racer in bare aluminum</figcaption>
           </figure>
           <figure>
             <Photo src="restoration/black-prewar-shop.jpg" alt="Prewar automobiles and restoration work inside the Pumphrey and Co. shop" />
-            <figcaption>Shop restoration</figcaption>
+            <figcaption>Cars in the restoration shop</figcaption>
           </figure>
           <figure>
             <Photo src="gallery/black-prewar-plate.jpg" alt="Prewar automobiles grouped inside the shop" />
-            <figcaption>Prewar restoration</figcaption>
+            <figcaption>Prewar cars parked together</figcaption>
           </figure>
         </div>
 
         <figure class="gallery-feature-image">
           <Photo src="shop/pumphrey-shop-wide.jpg" alt="Wide view of the Pumphrey and Co. shop with cars and equipment" />
-          <figcaption>Shop process</figcaption>
+          <figcaption>Wide view of the workshop</figcaption>
         </figure>
       </div>
     </section>
 
-    <ContactSection eyebrow="Have a serious project?" heading="You've seen the shop. Bring the car.">
-      Call Matt directly. If the car, part, or repair is a fit for the shop, he can usually tell you the right next step.
+    <ContactSection heading="Have a similar car or part?" primary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }} secondary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }}>
+      If you see a car like yours here, tell Matt which photo caught your eye and what yours needs. You can email a picture of your own car, too.
     </ContactSection>
   </main>
 </BaseLayout>

@@ -6,9 +6,9 @@ const poster = await getImage({ src: posterSource, width: 1280, format: 'webp', 
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'About Pumphrey & Co. | Antique Restoration & Custom Fabrication in Campbell, CA';
-const description = 'Antique restoration and custom fabrication in Campbell, CA, led by owner Matt Pumphrey. Full and partial restoration, mechanical work and engine machining.';
-const shareTitle = 'Antique Restoration and Custom Fabrication';
+const title = 'Matt Pumphrey · Vintage Car Restoration in Campbell, CA';
+const description = 'Meet Matt Pumphrey, owner of the Campbell machine and restoration shop. See how he plans full builds and partial restorations with each owner.';
+const shareTitle = 'Matt Pumphrey and his shop';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
@@ -19,12 +19,12 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="about-hero" aria-label="About Pumphrey and Co.">
       <div class="shell about-hero-grid">
         <div class="about-hero-copy">
-          <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>About the shop</p>
-          <h1>Antique restoration, custom fabrication.</h1>
-          <p>Pumphrey &amp; Co. works on antique, prewar, vintage, and classic cars where replacement parts, routine repair, and modern assumptions stop being useful.</p>
+          <p class="eyebrow hero-eyebrow">Campbell, California</p>
+          <h1>Matt Pumphrey and his shop</h1>
+          <p>One of Matt’s own cars is a 1912 Ford Model T built as a racer. He brought it on CarCast in 2011. You can still watch it run through the countryside.</p>
           <div class="about-hero-actions">
             <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
-            <a class="button button-ghost" href="#inside-the-shop">See the Work</a>
+            <a class="button button-ghost" href="/gallery/">See the gallery</a>
           </div>
         </div>
         <figure class="about-hero-media">
@@ -36,12 +36,10 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="about-opening">
       <div class="shell about-opening-grid">
         <div>
-          <p class="eyebrow">Who runs it</p>
-          <h2>Led by owner Matt Pumphrey.</h2>
+          <h2>You decide how far to take it</h2>
         </div>
         <div class="about-rich-copy">
-          <p>Pumphrey &amp; Co. is passionate about every classic and antique restoration it takes on. The shop is known nationally and internationally for attention to detail, quality craftsmanship, and personal customer service.</p>
-          <p>Matt works with each owner to decide exactly how the car should be restored. The shop photographs and documents every project online, so owners can follow along as the work progresses.</p>
+          <p>Matt plans the restoration with you. If you like the body as it is and want the car back on the road, the job can stay mechanical. For a full restoration, the shop takes the whole car apart. Matt photographs the work and posts progress online so you can follow your car from home.</p>
         </div>
       </div>
     </section>
@@ -49,24 +47,23 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="about-method">
       <div class="shell about-method-grid">
         <div class="about-method-heading">
-          <p class="eyebrow">The work</p>
-          <h2>How much restoration does your car need?</h2>
+          <h2>How much work does your car need?</h2>
         </div>
         <div class="about-method-list" aria-label="Pumphrey and Co. restoration options">
           <div>
             <span>01</span>
             <h3>Full restoration</h3>
-            <p>The car is completely disassembled, and every part and system is restored. That limits ongoing maintenance and future restoration.</p>
+            <p>We take the car apart and restore each system. On a complete build, that can include preparing the body for paint, fitting the interior and making a convertible top.</p>
           </div>
           <div>
             <span>02</span>
             <h3>Partial restoration</h3>
-            <p>A good approach for owners who drive their cars hard but do not show them. The scope is built from a variety of options.</p>
+            <p>If you drive the car regularly, start with what you want to fix. A sound interior or a finish you like can stay exactly as it is.</p>
           </div>
           <div>
             <span>03</span>
-            <h3>Mechanical and performance</h3>
-            <p>Everything from a simple tune up to full mechanical upgrades. Every installation is evaluated before the job starts, and estimates are concise.</p>
+            <h3>Mechanical and performance work</h3>
+            <p>The work ranges from a tune up to a driveline upgrade. Matt goes over how the parts will work together and gives you an estimate before installation.</p>
           </div>
         </div>
       </div>
@@ -78,10 +75,9 @@ import ContactSection from '../components/ContactSection.astro';
           <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Machine controls inside the Pumphrey and Co. shop" />
         </figure>
         <div class="about-profile-copy">
-          <p class="eyebrow">Customers</p>
-          <h2>What Matt's customers say.</h2>
-          <p>&ldquo;Matt is honest as the day is long. Couple this with the incredible attention to detail, outstanding craftsmanship, and an immense breadth of knowledge of high end vehicles over the past century, and you have a restoration shop that knows what they are doing.&rdquo;</p>
-          <p>&ldquo;The rates are fair and Matt is very upfront about the unknown, which is inevitable with older vehicles. If you want someone that takes the correct approach, give Matt a visit.&rdquo;</p>
+          <h2>Owners on working with Matt</h2>
+          <p>“Matt is honest as the day is long.”</p>
+          <p>“If you need any convincing about this shop’s ability, ask Matt what cars he is currently working on.”</p>
           </div>
       </div>
     </section>
@@ -95,8 +91,8 @@ import ContactSection from '../components/ContactSection.astro';
       </div>
     </section>
 
-    <ContactSection eyebrow="Start with the problem" heading="Bring us the hard problem.">
-      Call Matt directly. He can usually tell you quickly whether the project is a good fit and what the right approach should be.
+    <ContactSection heading="Tell Matt about your car" primary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }} secondary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }}>
+      What do you want to keep original? What would you like to change? Call Matt to talk it through, or email a few photos of the car as it sits.
     </ContactSection>
   </main>
   <script is:inline>

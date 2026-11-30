@@ -3,9 +3,9 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Engine Machining & Babbitt Bearing Work | Campbell, CA | Pumphrey & Co.';
-const description = 'Engine machining, boring, honing, line boring, Babbitt bearing pouring and CNC parts for antique, prewar and classic cars. Campbell, CA.';
-const shareTitle = 'Engines That Can\'t Be Treated Like Catalog Rebuilds';
+const title = 'Vintage Engine Machining & Babbitt Bearings · Campbell, CA';
+const description = 'Boring, honing, line boring, valve work and poured Babbitt bearings. Pumphrey & Co. also machines fittings and adapters for antique engines.';
+const shareTitle = 'Engine machining for vintage cars';
 import ContactSection from '../components/ContactSection.astro';
 ---
 <BaseLayout title={title} description={description} shareTitle={shareTitle}>
@@ -16,12 +16,12 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="machine-work/machine-handwheel-detail.jpg" alt="Machine tool detail inside the Pumphrey and Co. shop" class="service-hero-image" priority sizes="100vw" />
       <div class="service-hero-overlay"></div>
       <div class="shell service-hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Engine machining</p>
-        <h1>Engines the parts catalog gave up on.</h1>
-        <p>Boring, honing, line boring and Babbitt bearings for antique, prewar and classic engines. When the part can't be bought, the shop machines it.</p>
+        <p class="eyebrow hero-eyebrow">Campbell machine shop</p>
+        <h1>Engine machining for vintage cars</h1>
+        <p>We bore and hone cylinders, pour Babbitt bearings and machine replacement parts for antique and classic engines. If you have the worn part, hang on to it. Matt may be able to use it as a pattern.</p>
         <div class="hero-actions">
           <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
-          <a class="button button-ghost" href="#capabilities">View Capabilities</a>
+          <a class="button button-ghost" href="#capabilities">Engine services</a>
         </div>
       </div>
     </section>
@@ -29,12 +29,10 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="inner-intro">
       <div class="shell inner-intro-grid">
         <div>
-          <p class="eyebrow">The problem</p>
-          <h2>When the parts book runs out.</h2>
+          <h2>Can the original part be saved?</h2>
         </div>
         <div class="inner-copy">
-          <p>Many antique, vintage, and classic cars reach a point where ordinary parts replacement is no longer an option. The casting is worn. The bearing has failed. The shaft is no longer true. The part number means little because nobody has made the part for decades.</p>
-          <p>From its shop in Campbell, California, Pumphrey &amp; Co. works on prewar, brass-era and later collector cars where the right answer takes measuring, machining and repair.</p>
+          <p>Matt measures the wear and checks for earlier repairs. A casting may have enough material left to machine again. A damaged fitting can still tell him the dimensions he needs to make another.</p>
         </div>
       </div>
     </section>
@@ -55,9 +53,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="engine-machining" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">01</span>
             <p class="eyebrow">Engine Machining</p>
-            <h2>Engines that aren't catalog rebuilds.</h2>
-            <p>Older engines often arrive with a mix of age, wear, previous repairs and missing information. Pumphrey &amp; Co. starts by working out what the engine needs, then decides what can be machined, repaired, reused or replaced.</p>
-            <p>The work may involve measuring, surfacing, boring, fitting and machining related components, or working through damage in castings and assemblies that need more thought than a modern production rebuild. A rare engine does not get a standard recipe.</p>
+            <h2>Cylinder bores and valve work</h2>
+            <p>We measure each cylinder before boring or honing it. The shop also does valve work, surfaces engine components and line bores bearing housings.</p>
             <ul class="capability-spec-list" aria-label="Engine machining capabilities">
               <li>Boring &amp; Honing</li>
               <li>Valve Work</li>
@@ -68,9 +65,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="babbitt-bearing-work" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">02</span>
             <p class="eyebrow">Babbitt Bearing Work</p>
-            <h2>Babbitt bearings, poured and fitted.</h2>
-            <p>Many early automobiles run on Babbitt bearings. Done properly, Babbitt work takes preparation, fit, alignment, machining, and a clear understanding of how the engine will run.</p>
-            <p>For owners of brass-era and prewar automobiles and other early engines, the bearing work often decides whether the car can be trusted. Pumphrey &amp; Co. evaluates worn bearing surfaces and recommends the right repair instead of a simple replacement.</p>
+            <h2>Poured bearings for early engines</h2>
+            <p>Many brass era and prewar engines use poured bearings. We inspect the worn bearing surfaces, pour new Babbitt where needed and machine it to fit the shaft.</p>
             <ul class="capability-spec-list" aria-label="Babbitt bearing capabilities">
               <li>Pouring</li>
               <li>Machining</li>
@@ -81,9 +77,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="cnc-machine-work" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">03</span>
             <p class="eyebrow">CNC Machine Work</p>
-            <h2>CNC parts for what can't be bought.</h2>
-            <p>CNC machining is useful when a missing, damaged, or no longer manufactured component needs to be reproduced or adapted with precision. Pumphrey &amp; Co. brings it in when the project calls for it.</p>
-            <p>The shop starts with the physical part in front of it, evaluates the original, and machines, fabricates or repairs from there.</p>
+            <h2>Reproducing a missing fitting</h2>
+            <p>Bring the original fitting if you have it, even if it’s broken. We machine reproduction fittings, adapters and custom components to fit the assembly they came from.</p>
             <ul class="capability-spec-list" aria-label="CNC machine work capabilities">
               <li>Custom Components</li>
               <li>Reproduction Fittings</li>
@@ -94,9 +89,8 @@ import ContactSection from '../components/ContactSection.astro';
           <article class="capability-service" id="automotive-mechanics" data-capability-section>
             <span class="capability-ghost-number" aria-hidden="true">04</span>
             <p class="eyebrow">Automotive Mechanics</p>
-            <h2>Fuel, cooling, driveline and brakes.</h2>
-            <p>Rare cars are more than engines and machined parts. They have fuel systems, driveline pieces, cooling issues, linkages, hardware, fittings and old assemblies that all have to work together. Pumphrey &amp; Co. diagnoses the problem, preserves what makes sense, and repairs what can be made right.</p>
-            <p>That matters most on cars where replacement parts are scarce, previous work has introduced new problems, or modern assumptions do not fit the machine. The result should be a car you can drive with confidence.</p>
+            <h2>Fuel, cooling, driveline and brakes</h2>
+            <p>An engine can run well and the car can still overheat or stop poorly. We trace the trouble through the system, including old linkages, fittings and repairs made over the years.</p>
             <ul class="capability-spec-list" aria-label="Automotive mechanics capabilities">
               <li>Drivetrain</li>
               <li>Braking Systems</li>
@@ -107,8 +101,8 @@ import ContactSection from '../components/ContactSection.astro';
       </div>
     </section>
 
-    <ContactSection eyebrow="Who we serve" heading="For collectors who know why the mechanical work matters.">
-      Pumphrey & Co. serves serious collectors, caretakers, and owners of antique, vintage, and classic cars from Campbell and Santa Clara County to the wider Bay Area, including Palo Alto, Los Gatos, Saratoga, and Atherton.
+    <ContactSection heading="Ask Matt about your engine" primary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }} secondary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }}>
+      Tell Matt which engine you have, what it’s doing and whether it’s apart. If you have an old bearing or a damaged fitting, send a photo.
     </ContactSection>
   </main>
   <script is:inline>

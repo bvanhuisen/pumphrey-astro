@@ -5,13 +5,13 @@ const {
   eyebrow,
   heading,
   primary = { label: 'Call (408) 371-8030', href: 'tel:4083718030' },
-  secondary = { label: 'Contact Matt', href: 'mailto:matt@pumphreyandco.com' },
+  secondary = { label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' },
 } = Astro.props;
 ---
 <section class="final-cta" id="contact">
   <div class="shell cta-grid">
     <div>
-      <p class="eyebrow">{eyebrow}</p>
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
       <h2>{heading}</h2>
       <p><slot /></p>
       <slot name="extra" />
@@ -34,7 +34,7 @@ const {
         </div>
         <div>
           <dt>Hours</dt>
-          <dd>Monday-Friday<br />9:00 AM-5:00 PM</dd>
+          <dd>Monday through Friday<br />9:00 AM to 5:00 PM</dd>
         </div>
       </dl>
     </div>

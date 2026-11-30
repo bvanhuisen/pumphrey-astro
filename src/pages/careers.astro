@@ -3,9 +3,9 @@ import Photo from '../components/Photo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 
-const title = 'Machinist & Fabricator Jobs in Campbell, CA | Pumphrey & Co.';
-const description = 'Machining, Babbitt bearings, fabrication and welding on cars most shops never touch. No application form. Email Matt with the work you\'ve done.';
-const shareTitle = 'Rare Work That Takes Real Skill';
+const title = 'Machining & Fabrication Jobs · Pumphrey & Co., Campbell, CA';
+const description = 'Work on antique and classic cars in Campbell. Email Matt Pumphrey about your trade experience and the machining or fabrication work you’ve done.';
+const shareTitle = 'Work on prewar and classic cars';
 import ContactSection from '../components/ContactSection.astro';
 ---
 
@@ -17,13 +17,13 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="shop/pumphrey-shop-wide.jpg" alt="Pumphrey and Co. workshop floor with rare cars and shop equipment" class="careers-hero-image" priority sizes="100vw" />
       <div class="careers-hero-overlay"></div>
       <div class="shell careers-hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Now hiring</p>
-        <h1>Rare work that takes real skill.</h1>
-        <p>Machining, Babbitt bearings, fabrication and welding on cars most shops never touch. Bring a trade background and the drive to learn the rest.</p>
+        <p class="eyebrow hero-eyebrow">Campbell, California</p>
+        <h1>Work on prewar and classic cars</h1>
+        <p>Matt is looking for people with a skilled trade background for machining and fabrication work in Campbell. Experience with older cars is welcome.</p>
         <ul class="careers-tags" aria-label="Career focus areas">
-          <li>Skilled trade background</li>
-          <li>Machining &amp; fabrication</li>
-          <li>Vintage &amp; prewar cars</li>
+          <li>Skilled trades</li>
+          <li>Machining and fabrication</li>
+          <li>Vintage and prewar cars</li>
         </ul>
       </div>
     </section>
@@ -34,28 +34,19 @@ import ContactSection from '../components/ContactSection.astro';
           <Photo src="shop/pumphrey-shop-bench.jpg" alt="Tools, parts, and workbench inside Pumphrey and Co." />
         </figure>
         <div class="careers-section-copy">
-          <p class="eyebrow">The shop</p>
-          <h2>A trade, in a shop that respects it.</h2>
-          <p>A clean, well-equipped shop and the best work of your career, on cars you won't see anywhere else. Pay reflects what you bring, and the right person learns the full range here.</p>
-          <!-- Pay specifics should be confirmed with Matt before launch. -->
+          <h2>The work you’ll find here</h2>
+          <p>The shop pours Babbitt bearings, repairs cast iron and makes parts for brass era and prewar cars. You’ll have room to learn work beyond your trade. Pay depends on experience.</p>
           <ul class="careers-tags" aria-label="Shop benefits">
-            <li>Competitive pay</li>
-            <li>Equipped shop</li>
-            <li>Learn from a master</li>
+            <li>Pay based on experience</li>
+            <li>Equipped machine shop</li>
+            <li>Learn on the job</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <ContactSection eyebrow="How to reach out" heading="Tell us what you can do." primary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }} secondary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }}>
-      We are not using an application form. Email Matt directly with your experience, the kind of work you have done, and why this shop interests you. Include a resume or examples of your work if you have them.
-      <Fragment slot="extra">
-        <ul class="careers-tags" aria-label="Application requirements">
-            <li>Write directly</li>
-            <li>Share your experience</li>
-            <li>Real applicants only</li>
-          </ul>
-      </Fragment>
+    <ContactSection heading="Tell Matt about a job you’ve done" primary={{ label: 'Email Matt', href: 'mailto:matt@pumphreyandco.com' }} secondary={{ label: 'Call (408) 371-8030', href: 'tel:4083718030' }}>
+      Email Matt about a job you know well. Say what you did yourself and which tools you used. Include photos or a résumé if you have them.
     </ContactSection>
   </main>
 </BaseLayout>
