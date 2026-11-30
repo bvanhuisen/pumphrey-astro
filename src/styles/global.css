@@ -114,9 +114,9 @@ main p, main li { max-width: var(--measure); }
   right: 0;
   left: 0;
   /* Solid bar in the logo's charcoal; the wheel overhangs the bottom edge */
-  --logo-w: clamp(240px, 21vw, 300px);
-  --logo-top: 10px;
-  --overhang: 16px;
+  --logo-w: clamp(240px, 20vw, 280px);
+  --logo-top: 8px;
+  --overhang: calc(var(--logo-top) * -1);
   --header-h: calc(var(--logo-top) + var(--logo-w) * 187 / 512 - var(--overhang));
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   background: #141915;
@@ -1494,7 +1494,7 @@ blockquote cite {
 }
 
 @media (max-width: 1120px) {
-  .site-header { --logo-w: 290px; }
+  .site-header { --logo-w: 270px; }
   .header-row { grid-template-columns: 1fr auto auto; gap: 1rem; }
   .main-nav { display: none; }
   .mobile-nav { display: block; }
@@ -1595,7 +1595,7 @@ blockquote cite {
 @media (max-width: 720px) {
   .eyebrow-place { display: none; }
   :root { --hero-pt: 124px; }
-  .site-header { --logo-w: min(270px, calc(100vw - 2 * var(--gutter) - 64px)); --logo-top: 8px; --overhang: 14px; }
+  .site-header { --logo-w: min(250px, calc(100vw - 2 * var(--gutter) - 64px)); --logo-top: 6px; }
   .header-row { gap: 1rem; }
   .brand-main { }
   .brand-sub { }
