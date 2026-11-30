@@ -245,6 +245,9 @@ main p, main li { max-width: var(--measure); }
 }
 .header-actions { display: flex; align-items: center; gap: 0.8rem; }
 .phone-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   color: #e8e3da;
   font-size: var(--text-small); line-height: var(--leading-small);
   font-weight: 700;
@@ -435,8 +438,11 @@ main p, main li { max-width: var(--measure); }
 }
 .text-link {
   width: fit-content;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   margin-top: auto;
-  padding-top: 1.25rem;
+  padding-top: 0.75rem;
   color: #f4c82b;
   font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-label);
   font-weight: 700;
