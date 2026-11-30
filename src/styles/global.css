@@ -330,7 +330,6 @@ main p, main li { max-width: var(--measure); }
   text-transform: uppercase;
   white-space: nowrap;
 }
-.proof-item:first-child { color: var(--accent); }
 .proof-item:last-child { border-right: 0; }
 
 .manifesto-section,
@@ -803,24 +802,28 @@ main p, main li { max-width: var(--measure); }
 .capability-spec-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0;
+  gap: 0.6rem 1.6rem;
   margin: 1.65rem 0 0;
   padding: 0;
   list-style: none;
 }
 .capability-spec-list li {
-  min-width: 190px;
-  padding: 0.95rem 1rem;
-  border: 1px solid rgba(224, 168, 46, 0.48);
-  border-right: 0;
-  color: #f1d978;
-  font-size: var(--text-small); line-height: var(--leading-small); letter-spacing: var(--tracking-label);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--soft);
+  font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-label);
   font-weight: 700;
-  text-align: center;
   text-transform: uppercase;
 }
-.capability-spec-list li:first-child { background: rgba(224, 168, 46, 0.08); }
-.capability-spec-list li:last-child { border-right: 1px solid rgba(224, 168, 46, 0.48); }
+.capability-spec-list li::before,
+.careers-tags li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  flex: none;
+  background: var(--accent);
+}
 
 .service-pullquote {
   padding: 68px 0;
@@ -923,17 +926,17 @@ main p, main li { max-width: var(--measure); }
 .careers-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
+  gap: 0.6rem 1.6rem;
   margin: 1.65rem 0 0;
   padding: 0;
   list-style: none;
 }
 .careers-tags li {
-  padding: 0.68rem 0.9rem;
-  border: 1px solid rgba(224, 168, 46, 0.48);
-  background: rgba(224, 168, 46, 0.06);
-  color: #f0d477;
-  font-size: var(--text-small); line-height: var(--leading-small); letter-spacing: var(--tracking-label);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--soft);
+  font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-label);
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -1708,12 +1711,6 @@ blockquote cite {
   .section-number { grid-row: auto; font-size: 2.5rem; }
   .capability-copy h2 { }
   .capability-service h2 { }
-  .capability-spec-list { display: grid; grid-template-columns: 1fr; gap: 0.65rem; }
-  .capability-spec-list li {
-    min-width: 0;
-    border: 1px solid rgba(224, 168, 46, 0.48);
-    text-align: left;
-  }
   .technical-image-break,
   .technical-image-break img { min-height: 260px; height: 260px; }
   .capability-detail { padding: 0 1.2rem 1.2rem; }
@@ -1723,12 +1720,6 @@ blockquote cite {
   .machine-photo img { min-height: 300px; }
   .collector-list { grid-template-columns: 1fr; }
   .careers-trade-photo { min-height: 280px; }
-  .careers-tags {
-    gap: 0.55rem;
-  }
-  .careers-tags li {
-    width: 100%;
-  }
   .featured-image { min-height: 330px; }
   .quote-mark { font-size: 6rem; }
 }
