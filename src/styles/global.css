@@ -117,7 +117,7 @@ main p, main li { max-width: var(--measure); }
   --logo-w: clamp(240px, 20vw, 280px);
   --logo-top: 8px;
   --overhang: calc(var(--logo-top) * -1);
-  --header-h: calc(var(--logo-top) + var(--logo-w) * 187 / 512 - var(--overhang));
+  --header-h: calc(var(--logo-top) + var(--logo-w) * 486 / 1536 - var(--overhang));
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   background: #141915;
 }
@@ -136,7 +136,7 @@ main p, main li { max-width: var(--measure); }
   width: var(--logo-w);
   height: auto;
   margin-top: var(--logo-top);
-  margin-bottom: calc(var(--header-h) - var(--logo-top) - var(--logo-w) * 187 / 512);
+  margin-bottom: calc(var(--header-h) - var(--logo-top) - var(--logo-w) * 486 / 1536);
 }
 .brand-main {
   font-family: var(--serif);
