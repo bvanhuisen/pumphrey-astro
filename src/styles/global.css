@@ -1779,3 +1779,64 @@ blockquote cite {
     padding-inline: 0.82rem;
   }
 }
+
+/* Desktop: side-by-side columns start on the same line */
+@media (min-width: 1121px) {
+  .manifesto-grid,
+  .cta-grid,
+  .about-hero-grid,
+  .about-opening-grid,
+  .about-method-grid,
+  .about-profile-grid,
+  .inner-intro-grid,
+  .gallery-intro-grid,
+  .gallery-split,
+  .careers-trade-grid { align-items: start; }
+  .manifesto-copy,
+  .about-rich-copy,
+  .inner-copy,
+  .gallery-intro-grid > p { padding-top: 0; border-top: 0; }
+  .about-method-list { border-top: 0; }
+  .about-method-list div:first-child { padding-top: 0; }
+
+  /* Service pages: capability menu becomes a tab bar above the content */
+  .capability-text-stack { grid-template-columns: 1fr; gap: 0; }
+  .capability-index {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 0;
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+  }
+  .capability-index-title { margin: 0; white-space: nowrap; }
+  .capability-index ol { display: flex; flex: 1; border-top: 0; }
+  .capability-index li { flex: 1; }
+  .capability-index a {
+    min-height: 44px;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 1.1rem 0.25rem;
+    border-bottom: 2px solid transparent;
+  }
+  .capability-body { border-top: 0; }
+  .capability-service {
+    display: grid;
+    grid-template-columns: minmax(320px, 0.82fr) minmax(0, 1.18fr);
+    column-gap: clamp(3rem, 6vw, 6rem);
+    align-items: start;
+    scroll-margin-top: 80px;
+  }
+  .capability-service > .capability-head { grid-column: 1; }
+  .capability-service > .capability-copy-col { grid-column: 2; }
+  .capability-copy-col > p:first-child { margin-top: 0; }
+}
+
+/* Tablet: service card text starts level with its photo */
+@media (min-width: 721px) and (max-width: 1120px) {
+  .service-copy { padding-top: 0; }
+}
