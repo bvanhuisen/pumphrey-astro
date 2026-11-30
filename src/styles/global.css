@@ -113,26 +113,30 @@ main p, main li { max-width: var(--measure); }
   top: 0;
   right: 0;
   left: 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(8, 10, 10, 0.72);
-  backdrop-filter: blur(10px);
+  /* Solid bar in the logo's charcoal; the wheel overhangs the bottom edge */
+  --logo-w: clamp(240px, 21vw, 300px);
+  --logo-top: 10px;
+  --overhang: 16px;
+  --header-h: calc(var(--logo-top) + var(--logo-w) * 200 / 582 - var(--overhang));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background: #252723;
 }
 .header-row {
-  min-height: 88px;
+  min-height: var(--header-h);
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: 34px;
 }
 .brand {
-  display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.32rem;
+  display: block;
+  align-self: start;
 }
 .brand-logo {
-  width: clamp(230px, 27vw, 360px);
+  width: var(--logo-w);
   height: auto;
+  margin-top: var(--logo-top);
+  margin-bottom: calc(var(--header-h) - var(--logo-top) - var(--logo-w) * 200 / 582);
 }
 .brand-main {
   font-family: var(--serif);
@@ -197,12 +201,13 @@ main p, main li { max-width: var(--measure); }
 .dropdown-menu a:last-child { border-bottom: 0; }
 .mobile-nav { display: none; }
 .mobile-nav summary {
+  width: 44px;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.78rem 0.95rem;
-  border: 1px solid var(--line-strong);
+  padding: 0;
+  border: 0;
   color: var(--cream);
   cursor: pointer;
   font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-label);
@@ -212,7 +217,6 @@ main p, main li { max-width: var(--measure); }
 }
 .mobile-nav summary::-webkit-details-marker { display: none; }
 .mobile-nav[open] summary {
-  border-color: var(--accent);
   color: var(--accent);
 }
 .mobile-nav-panel {
@@ -1490,6 +1494,7 @@ blockquote cite {
 }
 
 @media (max-width: 1120px) {
+  .site-header { --logo-w: 290px; }
   .header-row { grid-template-columns: 1fr auto auto; gap: 1rem; }
   .main-nav { display: none; }
   .mobile-nav { display: block; }
@@ -1590,7 +1595,8 @@ blockquote cite {
 @media (max-width: 720px) {
   .eyebrow-place { display: none; }
   :root { --hero-pt: 124px; }
-  .header-row { min-height: 76px; gap: 1rem; }
+  .site-header { --logo-w: min(270px, calc(100vw - 2 * var(--gutter) - 64px)); --logo-top: 8px; --overhang: 14px; }
+  .header-row { gap: 1rem; }
   .brand-main { }
   .brand-sub { }
   .header-actions .button { min-height: 40px; padding: 0.75rem 0.8rem; }
@@ -1765,10 +1771,6 @@ blockquote cite {
 @media (max-width: 560px) {
   .header-row { grid-template-columns: 1fr auto; }
   .header-actions { display: none; }
-  .mobile-nav summary {
-    min-height: 42px;
-    padding-inline: 0.82rem;
-  }
 }
 
 /* Desktop: side-by-side columns start on the same line */
