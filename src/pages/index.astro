@@ -10,18 +10,18 @@ const proofItems = [
   'Concours-Level Work',
   'Prewar to 1970s',
   'Machined In House',
-  'For Serious Collectors',
+  'Campbell, California',
 ];
 
 const serviceFeatures = [
   {
     number: '01',
-    label: 'Engine room',
+    label: 'Engines',
     title: 'Engine & Machine Work',
     href: '/engine-machine-work/',
     image: '/images/machine-work/machine-handwheel-detail.jpg',
     alt: 'Close-up of a yellow machine tool in the Pumphrey and Co. workshop',
-    text: 'Engine machining, Babbitt bearings and CNC parts for cars whose replacements are no longer on a shelf.',
+    text: 'Boring, honing and Babbitt bearings for engines whose parts left the catalog decades ago.',
   },
   {
     number: '02',
@@ -30,7 +30,7 @@ const serviceFeatures = [
     href: '/restoration-fabrication/',
     image: '/images/shop/pumphrey-shop-bench.jpg',
     alt: 'Workbenches and mechanical parts inside the Pumphrey and Co. shop',
-    text: 'Full and mechanical restoration, TIG and MIG welding, brazing and metal repair, with the finish built on the work underneath.',
+    text: 'Teardown to finished car, with the welding, brazing and cracked block repair in between.',
   },
   {
     number: '03',
@@ -39,7 +39,7 @@ const serviceFeatures = [
     href: '/specialty-services/',
     image: '/images/wheels/vintage-racer-wheel.jpg',
     alt: 'Raw aluminum vintage race car inside the Pumphrey and Co. workshop',
-    text: 'Cast iron welding, tire shaving, vintage air conditioning, wheel work and the odd problems that don\'t fit a standard menu.',
+    text: 'Hand mounted tires on wire wheels, tire shaving, obsolete rim sizes and air conditioning that fits a vintage dash.',
   },
 ];
 import ContactSection from '../components/ContactSection.astro';
@@ -52,9 +52,9 @@ import ContactSection from '../components/ContactSection.astro';
       <Photo src="hero/pumphrey-shop-blue-car.jpg" alt="Overhead view of rare collector car work inside the Pumphrey and Co. machine shop in Campbell, California" class="hero-image" priority sizes="100vw" />
       <div class="hero-overlay"></div>
       <div class="shell hero-content">
-        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Restoration and machining</p>
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-place">Campbell, CA · </span>Old cars, hard problems</p>
         <h1>When the part doesn't exist, we make it.</h1>
-        <p class="hero-lede">Full restoration, engine machining, Babbitt bearings and specialty work for rare prewar, antique and classic cars, all done in one Campbell shop.</p>
+        <p class="hero-lede">A cracked block, worn Babbitt bearings, a rim size nobody makes. Pumphrey &amp; Co. restores prewar, antique and classic cars in Campbell, and builds the parts you can't buy.</p>
         <div class="hero-actions">
           <a class="button button-accent" href="tel:4083718030">Call (408) 371-8030</a>
           <a class="button button-ghost" href="#services">View Services</a>
@@ -67,12 +67,12 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="manifesto-section">
       <div class="shell manifesto-grid">
         <div>
-          <p class="eyebrow">Under one roof</p>
-          <h2>From the bare casting to the finished car.</h2>
+          <p class="eyebrow">The shop</p>
+          <h2>The shop that makes the part restores the car.</h2>
         </div>
         <div class="manifesto-copy">
-          <p>Pumphrey &amp; Co. restores rare prewar, antique, vintage and classic cars with its own machine shop behind every job. When a part is worn out or doesn't exist, the shop makes it.</p>
-          <p>The work starts with the part, not the paint. Castings, tolerances, bearings and weld repairs come first, because the finish only lasts when the mechanical work under it is right.</p>
+          <p>Worn castings, failed bearings and shafts that are no longer true are the daily work. Pumphrey &amp; Co. repairs them or machines new ones, then builds the car back around them.</p>
+          <p>The cars run from prewar and antique to 1970s classics. They arrive with a problem the parts catalog can't solve.</p>
         </div>
       </div>
     </section>
@@ -80,10 +80,10 @@ import ContactSection from '../components/ContactSection.astro';
     <section class="services-section" id="services">
       <div class="shell section-heading split-heading">
         <div>
-          <p class="eyebrow">What the shop does</p>
-          <h2>Three ways into the shop.</h2>
+          <p class="eyebrow">The work</p>
+          <h2>Where old cars break.</h2>
         </div>
-        <p>Start with the one closest to your problem. All of it is done in house, in Campbell.</p>
+        <p>Engines wear out, metal cracks, and wheels outlive the sizes they were made in. Pick the one that sounds like yours.</p>
       </div>
 
       <div class="shell service-stack">
@@ -94,7 +94,7 @@ import ContactSection from '../components/ContactSection.astro';
     <GalleryPreview />
 
     <ContactSection eyebrow="Start with a phone call" heading="Have a car nobody else knows how to fix?">
-      Call or send Matt a message. He can quickly tell you whether your project is a good fit and what the right next step should be.
+      Call Matt and describe the problem. He will tell you on the phone whether the shop can fix it, and what to do first.
     </ContactSection>
   </main>
 </BaseLayout>
